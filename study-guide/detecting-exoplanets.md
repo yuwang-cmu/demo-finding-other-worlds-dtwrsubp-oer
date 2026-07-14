@@ -20,7 +20,7 @@
 - **1.4a–b:** Evaluate confirmation evidence and predict major discovery biases.
 :::
 
-## Chapter Logic
+## Chapter Logic{{attrs[#blk-cu7nfpbmd26x]}}
 
 An exoplanet detection is an argument, not merely a dot on an image. A physical system produces a signal; an instrument records flux or wavelength; a model connects a pattern to planet parameters; and follow-up observations test other explanations. The same geometry and thresholds that make a detection possible also shape the catalog astronomers later interpret.
 
@@ -200,11 +200,11 @@ Survey Y samples a much longer time baseline, so planets with longer periods hav
 - List three planet or star properties that affect detectability.
 - What must be known before a catalog can support a population-frequency claim?
 
-## Synthesis
+## Synthesis{{attrs[#blk-mckbc3uwetr8]}}
 
 Transit photometry and radial velocity begin with different observables, but they share one logic: physical interaction → recorded pattern → model → alternative tests → qualified claim. Transit depth can constrain radius ratio; stellar spectral motion can constrain a minimum mass. Geometry, noise, false positives, cadence, and target selection remain part of the result. Chapter 2 will combine these partial views to characterize a planet, while keeping the same distinction between measurement and inference.
 
-## Asset and License Record for This Chapter
+## Asset and License Record for This Chapter{{attrs[#blk-8ph2bp6wxiuu]}}
 
 | Asset | Source URL | License | Attribution |
 |---|---|---|---|
