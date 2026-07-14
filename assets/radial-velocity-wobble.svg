@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Stellar reflex motion and a radial-velocity curve</title>
+  <desc id="desc">A planet and star orbit a common center of mass. When the star moves toward the observer its spectral lines are blueshifted; when it moves away they are redshifted. The corresponding velocity curve alternates around zero and repeats once per orbit.</desc>
+  <rect width="1100" height="620" rx="30" fill="#111433"/>
+  <text x="55" y="60" fill="#f6f7ff" font-family="Inter,Arial" font-size="34" font-weight="700">The planet’s gravity makes the star “wobble”</text>
+  <g transform="translate(70 115)" font-family="Inter,Arial">
+    <rect width="420" height="420" rx="24" fill="#171a40" stroke="#6b73c8" stroke-width="2"/>
+    <ellipse cx="210" cy="205" rx="155" ry="95" fill="none" stroke="#5964aa" stroke-width="3"/>
+    <ellipse cx="210" cy="205" rx="38" ry="24" fill="none" stroke="#ff8f70" stroke-width="3"/>
+    <circle cx="210" cy="205" r="5" fill="#f6f7ff"/><text x="222" y="198" fill="#b9c7ff" font-size="15">center of mass</text>
+    <circle cx="238" cy="198" r="34" fill="#ffc857"/>
+    <circle cx="58" cy="205" r="17" fill="#71e0ff"/>
+    <path d="M260 145 L320 120" stroke="#ff8f70" stroke-width="5"/><path d="M312 111 L330 116 L317 132" fill="none" stroke="#ff8f70" stroke-width="5"/>
+    <text x="270" y="95" fill="#ffb49f" font-size="18">away → redshift</text>
+    <path d="M180 270 L115 300" stroke="#71e0ff" stroke-width="5"/><path d="M122 286 L106 305 L130 307" fill="none" stroke="#71e0ff" stroke-width="5"/>
+    <text x="42" y="344" fill="#9ceaff" font-size="18">toward → blueshift</text>
+  </g>
+  <g transform="translate(560 125)" font-family="Inter,Arial">
+    <text x="210" y="25" text-anchor="middle" fill="#f6f7ff" font-size="24" font-weight="700">stellar radial velocity</text>
+    <line x1="0" y1="210" x2="450" y2="210" stroke="#b9c7ff" stroke-width="3"/>
+    <line x1="0" y1="45" x2="0" y2="375" stroke="#b9c7ff" stroke-width="3"/>
+    <path d="M0 210 C55 45 110 45 165 210 C220 375 275 375 330 210 C375 75 420 70 450 150" fill="none" stroke="#71e0ff" stroke-width="7"/>
+    <line x1="0" y1="70" x2="450" y2="70" stroke="#6b73c8" stroke-dasharray="7 7"/>
+    <line x1="0" y1="350" x2="450" y2="350" stroke="#6b73c8" stroke-dasharray="7 7"/>
+    <text x="-10" y="75" text-anchor="end" fill="#ffb49f" font-size="17">away</text>
+    <text x="-10" y="355" text-anchor="end" fill="#9ceaff" font-size="17">toward</text>
+    <text x="225" y="415" text-anchor="middle" fill="#b9c7ff" font-size="18">time</text>
+    <path d="M160 382 H330" stroke="#ffc857" stroke-width="4"/><path d="M160 374 V390 M330 374 V390" stroke="#ffc857" stroke-width="4"/>
+    <text x="245" y="370" text-anchor="middle" fill="#fff6b0" font-size="17">one orbital period</text>
+  </g>
+  <text x="55" y="590" fill="#97a7dd" font-family="Inter,Arial" font-size="16">Curve is schematic. Amplitude depends on the companion, star, orbit, and inclination; stellar activity can also shift or reshape spectral lines.</text>
+</svg>

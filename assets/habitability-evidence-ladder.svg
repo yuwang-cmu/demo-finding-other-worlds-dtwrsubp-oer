@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 650" role="img" aria-labelledby="title desc">
+  <title id="title">Evidence ladder from measured signal to a life claim</title>
+  <desc id="desc">Four rising steps distinguish recorded signal, inferred planetary property, habitability-relevant possibility, and evidence of life. Each step requires additional models, uncertainty analysis, and tests of alternative explanations; being in a habitable zone is placed on the third step, not the fourth.</desc>
+  <rect width="1150" height="650" rx="30" fill="#111433"/>
+  <text x="55" y="62" fill="#f6f7ff" font-family="Inter,Arial" font-size="34" font-weight="700">Do not climb higher than the evidence allows</text>
+  <g font-family="Inter,Arial">
+    <path d="M70 525 H310 V415 H525 V305 H750 V195 H1080 V575 H70 Z" fill="#171a40" stroke="#6b73c8" stroke-width="3"/>
+    <g transform="translate(92 440)"><text fill="#71e0ff" font-size="20" font-weight="700">1 · Recorded signal</text><text y="34" fill="#f6f7ff" font-size="17">flux, wavelength, timing, velocity</text><text y="62" fill="#b9c7ff" font-size="16">instrument + uncertainty</text></g>
+    <g transform="translate(332 330)"><text fill="#ffc857" font-size="20" font-weight="700">2 · Inferred property</text><text y="34" fill="#f6f7ff" font-size="17">radius, mass, density, spectrum</text><text y="62" fill="#b9c7ff" font-size="16">model + assumptions</text></g>
+    <g transform="translate(550 220)"><text fill="#9fe38f" font-size="20" font-weight="700">3 · Habitability-relevant</text><text y="34" fill="#f6f7ff" font-size="17">orbital zone, climate possibility</text><text y="62" fill="#b9c7ff" font-size="16">conditional, not confirmed habitat</text></g>
+    <g transform="translate(780 110)"><text fill="#ff8f70" font-size="20" font-weight="700">4 · Evidence of life</text><text y="34" fill="#f6f7ff" font-size="17">converging, specific observations</text><text y="62" fill="#b9c7ff" font-size="16">abiotic alternatives tested</text></g>
+    <g transform="translate(800 390)">
+      <rect width="230" height="125" rx="20" fill="#38284c" stroke="#ff8f70"/>
+      <text x="115" y="36" text-anchor="middle" fill="#ffcfbf" font-size="18" font-weight="700">At every step</text>
+      <text x="24" y="68" fill="#f6f7ff" font-size="16">• state uncertainty</text>
+      <text x="24" y="94" fill="#f6f7ff" font-size="16">• test alternatives</text>
+    </g>
+  </g>
+  <text x="55" y="615" fill="#97a7dd" font-family="Inter,Arial" font-size="16">A habitable-zone orbit is useful context, but atmosphere, surface conditions, chemistry, history, and observational selection still matter.</text>
+</svg>

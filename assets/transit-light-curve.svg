@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic transit geometry and light curve</title>
+  <desc id="desc">Three positions show a planet before, during, and after crossing a star. Beneath them, normalized stellar flux falls during ingress, stays low during the transit, and rises during egress. Transit depth is labeled delta and is approximately the squared planet-to-star radius ratio in a simplified model.</desc>
+  <rect width="1100" height="620" rx="30" fill="#111433"/>
+  <text x="55" y="60" fill="#f6f7ff" font-family="Inter,Arial" font-size="34" font-weight="700">A transit converts geometry into a light curve</text>
+  <g transform="translate(110 105)">
+    <g transform="translate(0 0)"><circle cx="95" cy="95" r="72" fill="#ffc857"/><circle cx="-10" cy="95" r="18" fill="#71e0ff"/><text x="95" y="190" text-anchor="middle" fill="#b9c7ff" font-family="Inter,Arial" font-size="17">before</text></g>
+    <g transform="translate(355 0)"><circle cx="95" cy="95" r="72" fill="#ffc857"/><circle cx="95" cy="95" r="18" fill="#24305e" stroke="#71e0ff" stroke-width="4"/><text x="95" y="190" text-anchor="middle" fill="#b9c7ff" font-family="Inter,Arial" font-size="17">in transit</text></g>
+    <g transform="translate(710 0)"><circle cx="95" cy="95" r="72" fill="#ffc857"/><circle cx="200" cy="95" r="18" fill="#71e0ff"/><text x="95" y="190" text-anchor="middle" fill="#b9c7ff" font-family="Inter,Arial" font-size="17">after</text></g>
+  </g>
+  <g transform="translate(100 360)" font-family="Inter,Arial">
+    <line x1="0" y1="0" x2="0" y2="185" stroke="#b9c7ff" stroke-width="3"/>
+    <line x1="0" y1="185" x2="900" y2="185" stroke="#b9c7ff" stroke-width="3"/>
+    <text x="450" y="230" text-anchor="middle" fill="#b9c7ff" font-size="18">time</text>
+    <text x="-55" y="95" text-anchor="middle" fill="#b9c7ff" font-size="18" transform="rotate(-90 -55 95)">normalized flux</text>
+    <path d="M0 30 H225 C250 30 260 130 300 130 H600 C640 130 650 30 675 30 H900" fill="none" stroke="#71e0ff" stroke-width="7"/>
+    <line x1="190" y1="30" x2="190" y2="130" stroke="#ff8f70" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M178 40 L190 30 L202 40 M178 120 L190 130 L202 120" fill="none" stroke="#ff8f70" stroke-width="3"/>
+    <text x="155" y="88" text-anchor="end" fill="#ffb49f" font-size="22">depth δ</text>
+    <text x="450" y="110" text-anchor="middle" fill="#f6f7ff" font-size="20">planet blocks a fraction of the stellar disk</text>
+  </g>
+  <rect x="645" y="285" width="380" height="55" rx="16" fill="#25295e" stroke="#6b73c8"/>
+  <text x="835" y="321" text-anchor="middle" fill="#fff6b0" font-family="Inter,Arial" font-size="22">Simplified model: δ ≈ (Rₚ / R★)²</text>
+  <text x="55" y="598" fill="#97a7dd" font-family="Inter,Arial" font-size="15">Schematic only—not a measured light curve. Real shapes also depend on limb darkening, impact parameter, orbit, blending, and noise.</text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "customRendererTheme": false,
+  "builtInThemes": {
+    "mdhtml": "dark-elegant-3",
+    "slides": "neon"
+  },
+  "courseVisualIdentity": {
+    "name": "Observatory Signals",
+    "palette": {
+      "space": "#111433",
+      "signalCyan": "#71e0ff",
+      "spectralAmber": "#ffc857",
+      "cautionCoral": "#ff8f70"
+    },
+    "application": "Original SVG diagrams use this palette; text carriers rely only on registered orz built-in themes for reproducible Alembic rendering."
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "usageProfile": "public-oer",
+  "audience": "introductory undergraduate astronomy learners",
+  "access": "public-web",
+  "redistribution": "open-license",
+  "jurisdiction": "international",
+  "outputLicense": "CC-BY-SA-4.0",
+  "outputAuthors": [
+    {
+      "name": "Yu Wang",
+      "role": "accountable publisher and curator of this AI-generated Coursewerk demonstration",
+      "rightsHolder": true,
+      "accountabilityConfirmedByUser": true,
+      "aiAssistanceDisclosure": "The teaching materials were drafted, structured, formatted, and checked by an AI agent following Coursewerk without human-authored lesson content or subject-matter editing. Human involvement was limited to commissioning the demonstration, auditing the pipeline, consistency review, and publication oversight."
+    }
+  ],
+  "privacy": {
+    "containsPersonalData": false,
+    "containsRestrictedContent": false
+  },
+  "sourcePrecedence": [
+    "wikipedia-exoplanet-detection",
+    "wikipedia-exoplanet",
+    "wikipedia-doppler-spectroscopy",
+    "wikipedia-exoplanet-atmosphere",
+    "wikipedia-habitable-zone"
+  ],
+  "sources": [
+    {
+      "id": "wikipedia-exoplanet-detection",
+      "title": "Methods of detecting exoplanets",
+      "version": "live page; exact revision captured in SOURCE_CORPUS.json",
+      "publisher": "Wikipedia contributors",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets",
+      "role": "primary",
+      "use": "adaptation",
+      "scope": [
+        "whole article text relevant to direct and indirect detection, observational bias, and confirmation; separately licensed media excluded"
+      ],
+      "rightsBasis": {
+        "type": "open-license",
+        "license": "CC-BY-SA-4.0",
+        "evidenceType": "official-publisher-page",
+        "evidenceUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "verifiedAt": "2026-07-14",
+        "evidenceSnapshot": "metadata/evidence/wikipedia-exoplanet-detection.html",
+        "evidenceSha256": "25ef64cde47d2aad2a79d7479e8d30f2d734ade060897a785d84b576f440f5e3",
+        "evidenceRetrieval": {
+          "captureMode": "network",
+          "requestedUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "finalUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "redirectChain": [],
+          "retrievedAt": "2026-07-14T13:45:33.336Z",
+          "httpStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "byteLength": 152376,
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "evidenceCapture": {
+          "operator": {
+            "type": "automation",
+            "name": "Coursewerk Demo Builder"
+          },
+          "capturedAt": "2026-07-14T13:45:33.336Z",
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "processUseReview": {
+          "schemaVersion": 1,
+          "scannedAt": "2026-07-14T13:45:33.336Z",
+          "status": "no-notice-detected",
+          "legalEffectDetermined": false,
+          "notices": []
+        },
+        "preflightReceipt": "metadata/preflight/wikipedia-exoplanet-detection.json",
+        "preflightReceiptSha256": "43ff53afa9ebf9da6e5a4890ec6f12d2f6ba907eaff654bd3298ecb540095344"
+      },
+      "requiredAttribution": {
+        "textIncludes": "Wikipedia contributors",
+        "url": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modificationNotice": "Adapted and reorganized for this teaching resource.",
+        "placement": "metadata-and-relevant-deliverables"
+      }
+    },
+    {
+      "id": "wikipedia-exoplanet",
+      "title": "Exoplanet",
+      "version": "live page; exact revision captured in SOURCE_CORPUS.json",
+      "publisher": "Wikipedia contributors",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Exoplanet",
+      "role": "primary",
+      "use": "adaptation",
+      "scope": [
+        "whole article text relevant to exoplanet discovery, populations, physical properties, atmospheres, and orbital context; separately licensed media excluded"
+      ],
+      "rightsBasis": {
+        "type": "open-license",
+        "license": "CC-BY-SA-4.0",
+        "evidenceType": "official-publisher-page",
+        "evidenceUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "verifiedAt": "2026-07-14",
+        "evidenceSnapshot": "metadata/evidence/wikipedia-exoplanet-detection.html",
+        "evidenceSha256": "25ef64cde47d2aad2a79d7479e8d30f2d734ade060897a785d84b576f440f5e3",
+        "evidenceRetrieval": {
+          "captureMode": "network",
+          "requestedUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "finalUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "redirectChain": [],
+          "retrievedAt": "2026-07-14T13:45:37.818Z",
+          "httpStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "byteLength": 152376,
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "evidenceCapture": {
+          "operator": {
+            "type": "automation",
+            "name": "Coursewerk Demo Builder"
+          },
+          "capturedAt": "2026-07-14T13:45:37.818Z",
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "processUseReview": {
+          "schemaVersion": 1,
+          "scannedAt": "2026-07-14T13:45:37.818Z",
+          "status": "no-notice-detected",
+          "legalEffectDetermined": false,
+          "notices": []
+        },
+        "preflightReceipt": "metadata/preflight/wikipedia-exoplanet.json",
+        "preflightReceiptSha256": "62a6a996dcf2d701cadb1e5fbe440914602e2613cf5ab0e6690a4b44b81d8a92"
+      },
+      "requiredAttribution": {
+        "textIncludes": "Wikipedia contributors",
+        "url": "https://en.wikipedia.org/wiki/Exoplanet",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modificationNotice": "Adapted and reorganized for this teaching resource.",
+        "placement": "metadata-and-relevant-deliverables"
+      }
+    },
+    {
+      "id": "wikipedia-doppler-spectroscopy",
+      "title": "Doppler spectroscopy",
+      "version": "live page; exact revision captured in SOURCE_CORPUS.json",
+      "publisher": "Wikipedia contributors",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Doppler_spectroscopy",
+      "role": "primary",
+      "use": "adaptation",
+      "scope": [
+        "whole article text relevant to stellar radial velocity, orbital inference, minimum mass, noise, and limitations; separately licensed media excluded"
+      ],
+      "rightsBasis": {
+        "type": "open-license",
+        "license": "CC-BY-SA-4.0",
+        "evidenceType": "official-publisher-page",
+        "evidenceUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "verifiedAt": "2026-07-14",
+        "evidenceSnapshot": "metadata/evidence/wikipedia-exoplanet-detection.html",
+        "evidenceSha256": "25ef64cde47d2aad2a79d7479e8d30f2d734ade060897a785d84b576f440f5e3",
+        "evidenceRetrieval": {
+          "captureMode": "network",
+          "requestedUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "finalUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "redirectChain": [],
+          "retrievedAt": "2026-07-14T13:46:02.302Z",
+          "httpStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "byteLength": 152376,
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "evidenceCapture": {
+          "operator": {
+            "type": "automation",
+            "name": "Coursewerk Demo Builder"
+          },
+          "capturedAt": "2026-07-14T13:46:02.302Z",
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "processUseReview": {
+          "schemaVersion": 1,
+          "scannedAt": "2026-07-14T13:46:02.302Z",
+          "status": "no-notice-detected",
+          "legalEffectDetermined": false,
+          "notices": []
+        },
+        "preflightReceipt": "metadata/preflight/wikipedia-doppler-spectroscopy.json",
+        "preflightReceiptSha256": "e7b2938d1d970ab28a04226bde67d634ea352f71650b2133ae2950d8a24b1813"
+      },
+      "requiredAttribution": {
+        "textIncludes": "Wikipedia contributors",
+        "url": "https://en.wikipedia.org/wiki/Doppler_spectroscopy",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modificationNotice": "Adapted and reorganized for this teaching resource.",
+        "placement": "metadata-and-relevant-deliverables"
+      }
+    },
+    {
+      "id": "wikipedia-exoplanet-atmosphere",
+      "title": "Exoplanet atmosphere",
+      "version": "live page; exact revision captured in SOURCE_CORPUS.json",
+      "publisher": "Wikipedia contributors",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Exoplanet_atmosphere",
+      "role": "primary",
+      "use": "adaptation",
+      "scope": [
+        "whole article text relevant to transmission and emission spectroscopy, atmospheric composition, clouds, and interpretive uncertainty; separately licensed media excluded"
+      ],
+      "rightsBasis": {
+        "type": "open-license",
+        "license": "CC-BY-SA-4.0",
+        "evidenceType": "official-publisher-page",
+        "evidenceUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "verifiedAt": "2026-07-14",
+        "evidenceSnapshot": "metadata/evidence/wikipedia-exoplanet-detection.html",
+        "evidenceSha256": "25ef64cde47d2aad2a79d7479e8d30f2d734ade060897a785d84b576f440f5e3",
+        "evidenceRetrieval": {
+          "captureMode": "network",
+          "requestedUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "finalUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "redirectChain": [],
+          "retrievedAt": "2026-07-14T13:46:07.438Z",
+          "httpStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "byteLength": 152376,
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "evidenceCapture": {
+          "operator": {
+            "type": "automation",
+            "name": "Coursewerk Demo Builder"
+          },
+          "capturedAt": "2026-07-14T13:46:07.438Z",
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "processUseReview": {
+          "schemaVersion": 1,
+          "scannedAt": "2026-07-14T13:46:07.438Z",
+          "status": "no-notice-detected",
+          "legalEffectDetermined": false,
+          "notices": []
+        },
+        "preflightReceipt": "metadata/preflight/wikipedia-exoplanet-atmosphere.json",
+        "preflightReceiptSha256": "5e70b3069e0a075977b022afe01fd054134f69e309514c16713ec282b166f409"
+      },
+      "requiredAttribution": {
+        "textIncludes": "Wikipedia contributors",
+        "url": "https://en.wikipedia.org/wiki/Exoplanet_atmosphere",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modificationNotice": "Adapted and reorganized for this teaching resource.",
+        "placement": "metadata-and-relevant-deliverables"
+      }
+    },
+    {
+      "id": "wikipedia-habitable-zone",
+      "title": "Circumstellar habitable zone",
+      "version": "live page; exact revision captured in SOURCE_CORPUS.json",
+      "publisher": "Wikipedia contributors",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Circumstellar_habitable_zone",
+      "role": "primary",
+      "use": "adaptation",
+      "scope": [
+        "whole article text relevant to habitable-zone definitions, stellar dependence, climate assumptions, limitations, and habitability claims; separately licensed media excluded"
+      ],
+      "rightsBasis": {
+        "type": "open-license",
+        "license": "CC-BY-SA-4.0",
+        "evidenceType": "official-publisher-page",
+        "evidenceUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+        "verifiedAt": "2026-07-14",
+        "evidenceSnapshot": "metadata/evidence/wikipedia-exoplanet-detection.html",
+        "evidenceSha256": "25ef64cde47d2aad2a79d7479e8d30f2d734ade060897a785d84b576f440f5e3",
+        "evidenceRetrieval": {
+          "captureMode": "network",
+          "requestedUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "finalUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+          "redirectChain": [],
+          "retrievedAt": "2026-07-14T13:46:11.860Z",
+          "httpStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "byteLength": 152376,
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "evidenceCapture": {
+          "operator": {
+            "type": "automation",
+            "name": "Coursewerk Demo Builder"
+          },
+          "capturedAt": "2026-07-14T13:46:11.860Z",
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "processUseReview": {
+          "schemaVersion": 1,
+          "scannedAt": "2026-07-14T13:46:11.860Z",
+          "status": "no-notice-detected",
+          "legalEffectDetermined": false,
+          "notices": []
+        },
+        "preflightReceipt": "metadata/preflight/wikipedia-habitable-zone.json",
+        "preflightReceiptSha256": "e0b5c67267b86ffad4496b9eb3fcd4a3dcd484852767e92f13c6ef95c6a0dde3"
+      },
+      "requiredAttribution": {
+        "textIncludes": "Wikipedia contributors",
+        "url": "https://en.wikipedia.org/wiki/Circumstellar_habitable_zone",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modificationNotice": "Adapted and reorganized for this teaching resource.",
+        "placement": "metadata-and-relevant-deliverables"
+      }
+    }
+  ]
+}

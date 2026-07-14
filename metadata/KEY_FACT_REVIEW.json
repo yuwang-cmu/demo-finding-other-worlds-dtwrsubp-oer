@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "mode": "light",
+  "reviewKind": "same-model-independent-pass",
+  "authoringSystem": "OpenAI Codex",
+  "authoringModelId": "gpt-5",
+  "reviewer": {
+    "name": "OpenAI Codex same-model assurance reviewer",
+    "type": "ai",
+    "modelId": "gpt-5"
+  },
+  "independence": {
+    "separatePass": true,
+    "contextReset": true,
+    "approach": "After drafting, a separate checklist-driven pass reopened the foundation, revision-bound source record, media provenance, generated attribution, and chapter-level claims. It tested each high-level fact and license assertion against those records rather than accepting drafting notes."
+  },
+  "reviewedAt": "2026-07-14",
+  "bindings": {
+    "manifestSha256": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+    "licenseSha256": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2",
+    "foundationSha256": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+    "provenanceSha256": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065",
+    "attributionSha256": "ef9d715fd682954fb0d93b780f4e52d026856cdcab41479780dde650260263b7",
+    "sourceRecordSha256": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+    "deliverableTreeSha256": "f1fe71828adbb8f1ed0fda1f1dbed0b999c4d38df66a3bc3e34fc543067352ef"
+  },
+  "checks": [
+    {
+      "id": "accountable-identity",
+      "status": "passed",
+      "note": "FOUNDATION.json names Yu Wang—not an agent label—as accountable publisher, curator, and confirmed rights holder, and discloses the exact limited human role in this AI-generated demonstration."
+    },
+    {
+      "id": "source-identity-version",
+      "status": "passed",
+      "note": "Five distinct Wikipedia sources are bound to raw API snapshots, extracted-text hashes, revision IDs, timestamps, permanent URLs, and retrieval metadata. Redirect resolution is explicit: the requested atmosphere and circumstellar-zone pages resolve to Extraterrestrial atmosphere and Habitable zone."
+    },
+    {
+      "id": "source-license-evidence",
+      "status": "passed",
+      "note": "Every declared text source has a pre-ingestion receipt bound to a retained, hashed Wikimedia Terms of Use snapshot; the deterministic notice scan found no unresolved process-use notice and pre-ingestion assurance passed before the corpus was fetched."
+    },
+    {
+      "id": "external-media-rights",
+      "status": "passed",
+      "note": "Both external photographs are NASA works recorded as public domain on their Wikimedia Commons description pages; each local asset has an exact provenance row and a retained, hashed description-page receipt. The six SVG diagrams are identified as original self-generated package contributions."
+    },
+    {
+      "id": "output-license-compatibility",
+      "status": "passed",
+      "note": "CC BY-SA 4.0 matches the adapted Wikipedia text obligation and is compatible with the original diagrams and public-domain NASA photographs. The manifest, foundation, LICENSE, study-guide references, and generated attribution agree."
+    },
+    {
+      "id": "attribution-obligations",
+      "status": "passed",
+      "note": "The generated ATTRIBUTION.md exactly mirrors structured provenance. Learner-facing chapter records credit every embedded asset, and relevant deliverables name Wikipedia contributors, linked article identities, CC BY-SA 4.0, adaptation, and the revision record."
+    },
+    {
+      "id": "scientific-key-facts",
+      "status": "passed",
+      "note": "A separate claim audit checked the simplified transit equation and its stated boundaries, radial-velocity inclination/minimum-mass language, density synthesis and non-uniqueness, atmospheric observing geometries and degeneracy, habitable-zone claim calibration, abiotic oxygen caution, and method-dependent selection effects. No unsupported exact-data graphics or life claims remain."
+    }
+  ],
+  "keyFacts": [
+    {
+      "id": "fact-indirect-detection",
+      "claim": "Most exoplanet detections infer a planet from changes in the star–planet system rather than spatially resolving the planet.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-detection",
+        "wikipedia-exoplanet"
+      ],
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "slides/detecting-exoplanets.md",
+        "concepts/detecting-exoplanets.md"
+      ],
+      "note": "The detection-method source opens by distinguishing indirect strategies from the small directly detected subset; the package paraphrases this and consistently names the actual observable."
+    },
+    {
+      "id": "fact-transit-depth",
+      "claim": "Under the explicitly simplified transit model, fractional depth is approximately the squared planet-to-star radius ratio.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-detection"
+      ],
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "slides/detecting-exoplanets.md",
+        "practice/detecting-exoplanets.md"
+      ],
+      "note": "The package marks the relationship as approximate and separately names limb darkening, impact geometry, orbit, blending, stellar radius, and noise; the SVG is labeled schematic rather than measured data."
+    },
+    {
+      "id": "fact-transit-selection",
+      "claim": "Transit detectability depends on orbital alignment, planet-to-star size ratio, period, observing window, and noise, so a non-detection does not establish absence.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-detection"
+      ],
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "assessment-support/detecting-exoplanets.md",
+        "practice/detecting-exoplanets.md"
+      ],
+      "note": "Geometry and false positives are treated as core interpretation constraints, not optional caveats; practice Q7 explicitly limits the non-detection claim."
+    },
+    {
+      "id": "fact-radial-velocity",
+      "claim": "A planet's gravity produces stellar reflex motion and periodic Doppler shifts; without inclination information the usual result is a minimum-mass quantity proportional to $M_p\\sin i$.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-detection",
+        "wikipedia-doppler-spectroscopy"
+      ],
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "slides/detecting-exoplanets.md",
+        "practice/detecting-exoplanets.md"
+      ],
+      "note": "The text does not call the result exact mass and separately audits stellar activity, line-shape changes, and sparse sampling as competing explanations."
+    },
+    {
+      "id": "fact-density-synthesis",
+      "claim": "Combining mass and radius yields mean density through $\\rho=3M/(4\\pi R^3)$, but bulk density does not identify a unique interior composition.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-detection",
+        "wikipedia-exoplanet"
+      ],
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "slides/characterizing-exoplanets.md",
+        "practice/characterizing-exoplanets.md"
+      ],
+      "note": "The Earth-relative worked example is mathematically correct and explicitly refuses the invalid inference from equal mean density to equal composition."
+    },
+    {
+      "id": "fact-atmosphere-geometries",
+      "claim": "Transmission observations use starlight filtered through a transiting atmospheric limb, while secondary-eclipse differencing isolates a small planet-light contribution.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-atmosphere",
+        "wikipedia-exoplanet-detection"
+      ],
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "slides/characterizing-exoplanets.md",
+        "practice/characterizing-exoplanets.md"
+      ],
+      "note": "The diagram and text distinguish the two subtractions and identify clouds, overlap, wavelength coverage, chemistry, temperature, and stellar contamination as interpretation limits."
+    },
+    {
+      "id": "fact-habitable-zone",
+      "claim": "A habitable-zone orbit is model-dependent habitability context and is not by itself evidence of surface water, a habitable environment, or life.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-habitable-zone",
+        "wikipedia-exoplanet"
+      ],
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "slides/characterizing-exoplanets.md",
+        "practice/characterizing-exoplanets.md"
+      ],
+      "note": "Every learner-facing carrier uses calibrated wording and keeps atmosphere, climate, surface, subsurface, and definition choices visible."
+    },
+    {
+      "id": "fact-abiotic-oxygen",
+      "claim": "Atmospheric oxygen can arise from non-biological processes, so oxygen alone is not a sufficient biosignature claim.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-atmosphere"
+      ],
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "assessment-support/characterizing-exoplanets.md",
+        "practice/characterizing-exoplanets.md"
+      ],
+      "note": "The package uses oxygen only as a cautionary example and requires converging evidence plus explicit tests of abiotic alternatives."
+    },
+    {
+      "id": "fact-selection-effects",
+      "claim": "Detection and follow-up thresholds bias both discovered and well-characterized planet samples.",
+      "status": "verified",
+      "evidenceSourceIds": [
+        "wikipedia-exoplanet-detection",
+        "wikipedia-exoplanet"
+      ],
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "study-guide/characterizing-exoplanets.md",
+        "practice/detecting-exoplanets.md",
+        "practice/characterizing-exoplanets.md"
+      ],
+      "note": "The two chapters consistently separate raw observed catalogs from underlying occurrence and extend the audit to brightness, contrast, geometry, cadence, and follow-up feasibility."
+    }
+  ]
+}

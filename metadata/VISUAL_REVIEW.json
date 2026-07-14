@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "reviewer": {
+    "type": "human",
+    "name": "Yu Wang"
+  },
+  "reviewedAt": "2026-07-14",
+  "inspectionMethod": "browser-visual-dom",
+  "attestation": "Yu Wang reviewed the current course presentation in a browser, confirmed that it looks good, and approved generation of the publishable package.",
+  "carriers": [
+    {
+      "source": "practice/characterizing-exoplanets.md",
+      "carrier": "practice/characterizing-exoplanets.md.html",
+      "builder": "orz-mdhtml",
+      "sourceSha256": "dbb8597658f07aa7a694a57804099d2844b9e1ff4e4af7c3178061be646ee007",
+      "outputFingerprint": {
+        "algorithm": "sha256",
+        "normalization": "coursewerk-carrier-v1",
+        "value": "9b9402cce467ab159c2a509d97d7f071015d97307baf3b36655b18916a58e1b1"
+      },
+      "localAssetDigests": []
+    },
+    {
+      "source": "practice/detecting-exoplanets.md",
+      "carrier": "practice/detecting-exoplanets.md.html",
+      "builder": "orz-mdhtml",
+      "sourceSha256": "d3eb5a5fd54f2523ddf8c0f3c16b11de59493ca703d1bae4a66145bd0e7e26f5",
+      "outputFingerprint": {
+        "algorithm": "sha256",
+        "normalization": "coursewerk-carrier-v1",
+        "value": "a9c5c0fe4759bfe48e3a211c603fa5c7fdc1d4bf90b82c18ea23ba88969843d5"
+      },
+      "localAssetDigests": []
+    },
+    {
+      "source": "slides/characterizing-exoplanets.md",
+      "carrier": "slides/characterizing-exoplanets.slides.html",
+      "builder": "orz-slides",
+      "sourceSha256": "ad4acb1210a1b2915943a76d6c9780acd07f404c84c08cc7f9404a2d2a0eddc9",
+      "outputFingerprint": {
+        "algorithm": "sha256",
+        "normalization": "coursewerk-carrier-v1",
+        "value": "6065f3ed87c308ca066722a21cb840027826ddedd2e2e42ec9e714491f605ca0"
+      },
+      "localAssetDigests": [
+        {
+          "reference": "../assets/atmosphere-spectroscopy.svg",
+          "path": "assets/atmosphere-spectroscopy.svg",
+          "sha256": "42e29f684c53ee7dcea1266426324eca757542e4dcd7351a014c3daa437b2265"
+        },
+        {
+          "reference": "../assets/habitability-evidence-ladder.svg",
+          "path": "assets/habitability-evidence-ladder.svg",
+          "sha256": "0b8552e94ced453572506f3ccdad7698c167ca8b203693d43198ecaa364f27dd"
+        },
+        {
+          "reference": "../assets/jwst-primary-mirror.jpg",
+          "path": "assets/jwst-primary-mirror.jpg",
+          "sha256": "5a6e586ae2499c7515594a0fd4e1adc34dd020dd705c359e69f5bb3b4fd6b41b"
+        },
+        {
+          "reference": "../assets/mass-radius-density.svg",
+          "path": "assets/mass-radius-density.svg",
+          "sha256": "18698483666c736df1eaad1e14461e1a2282d3aa3419b58242943fe3a8be2e3f"
+        }
+      ]
+    },
+    {
+      "source": "slides/detecting-exoplanets.md",
+      "carrier": "slides/detecting-exoplanets.slides.html",
+      "builder": "orz-slides",
+      "sourceSha256": "4d4c33552bf84c2dca5567286dad5a7fe80d3d01c0a6a4a36f45bbe99f85c266",
+      "outputFingerprint": {
+        "algorithm": "sha256",
+        "normalization": "coursewerk-carrier-v1",
+        "value": "1978207396760c87d10d900e67d1f9b2c43bbc764aa61257e874a78b37dd0fcb"
+      },
+      "localAssetDigests": [
+        {
+          "reference": "../assets/detection-signal-chain.svg",
+          "path": "assets/detection-signal-chain.svg",
+          "sha256": "0d53145bcaa075fbe0dbfb6045c6007f38422602f04d3ecd5247d5e37ff02e05"
+        },
+        {
+          "reference": "../assets/kepler-clean-room.jpg",
+          "path": "assets/kepler-clean-room.jpg",
+          "sha256": "a2c9f8beab7fcd8c622d4f87b352591784fa4fed713d075f605646d62a64bd95"
+        },
+        {
+          "reference": "../assets/radial-velocity-wobble.svg",
+          "path": "assets/radial-velocity-wobble.svg",
+          "sha256": "3522217fa5d19bbb16b64d008c549364f26a9c8e81bd1c920f94d45630a5668e"
+        },
+        {
+          "reference": "../assets/transit-light-curve.svg",
+          "path": "assets/transit-light-curve.svg",
+          "sha256": "5f0661af2d94f89baf92f40793b7369506345083b915051d9514eedb19bc9527"
+        }
+      ]
+    },
+    {
+      "source": "study-guide/characterizing-exoplanets.md",
+      "carrier": "study-guide/characterizing-exoplanets.md.html",
+      "builder": "orz-mdhtml",
+      "sourceSha256": "8bd0498a51cdde8bd1c441a43643ec853fb7a75504a75067c7995ab3eb019e7b",
+      "outputFingerprint": {
+        "algorithm": "sha256",
+        "normalization": "coursewerk-carrier-v1",
+        "value": "b4d4dc4eda7f758ea80970ee87bdb1e8300ac0cc6cbb62b0a3346a3a0970ca54"
+      },
+      "localAssetDigests": [
+        {
+          "reference": "../assets/atmosphere-spectroscopy.svg",
+          "path": "assets/atmosphere-spectroscopy.svg",
+          "sha256": "42e29f684c53ee7dcea1266426324eca757542e4dcd7351a014c3daa437b2265"
+        },
+        {
+          "reference": "../assets/habitability-evidence-ladder.svg",
+          "path": "assets/habitability-evidence-ladder.svg",
+          "sha256": "0b8552e94ced453572506f3ccdad7698c167ca8b203693d43198ecaa364f27dd"
+        },
+        {
+          "reference": "../assets/jwst-primary-mirror.jpg",
+          "path": "assets/jwst-primary-mirror.jpg",
+          "sha256": "5a6e586ae2499c7515594a0fd4e1adc34dd020dd705c359e69f5bb3b4fd6b41b"
+        },
+        {
+          "reference": "../assets/mass-radius-density.svg",
+          "path": "assets/mass-radius-density.svg",
+          "sha256": "18698483666c736df1eaad1e14461e1a2282d3aa3419b58242943fe3a8be2e3f"
+        }
+      ]
+    },
+    {
+      "source": "study-guide/detecting-exoplanets.md",
+      "carrier": "study-guide/detecting-exoplanets.md.html",
+      "builder": "orz-mdhtml",
+      "sourceSha256": "84fb3c76b69e59ba376b35c683c59071c7c565ee1c974cb73c9c67296189b551",
+      "outputFingerprint": {
+        "algorithm": "sha256",
+        "normalization": "coursewerk-carrier-v1",
+        "value": "88687b1e1ff91d31a2aaf8e470d7fbfa90eb765077a0f6e986fde9706daf80b4"
+      },
+      "localAssetDigests": [
+        {
+          "reference": "../assets/detection-signal-chain.svg",
+          "path": "assets/detection-signal-chain.svg",
+          "sha256": "0d53145bcaa075fbe0dbfb6045c6007f38422602f04d3ecd5247d5e37ff02e05"
+        },
+        {
+          "reference": "../assets/kepler-clean-room.jpg",
+          "path": "assets/kepler-clean-room.jpg",
+          "sha256": "a2c9f8beab7fcd8c622d4f87b352591784fa4fed713d075f605646d62a64bd95"
+        },
+        {
+          "reference": "../assets/radial-velocity-wobble.svg",
+          "path": "assets/radial-velocity-wobble.svg",
+          "sha256": "3522217fa5d19bbb16b64d008c549364f26a9c8e81bd1c920f94d45630a5668e"
+        },
+        {
+          "reference": "../assets/transit-light-curve.svg",
+          "path": "assets/transit-light-curve.svg",
+          "sha256": "5f0661af2d94f89baf92f40793b7369506345083b915051d9514eedb19bc9527"
+        }
+      ]
+    }
+  ]
+}

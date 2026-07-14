@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">From an unseen planet to an evidence-based detection claim</title>
+  <desc id="desc">A star and orbiting planet produce either a transit light dip or a stellar velocity shift. Instruments record the signal, models infer parameters, and independent checks test alternative explanations.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" x2="1"><stop stop-color="#111433"/><stop offset="1" stop-color="#24205a"/></linearGradient>
+    <radialGradient id="star"><stop stop-color="#fff6b0"/><stop offset=".55" stop-color="#ffc857"/><stop offset="1" stop-color="#f08a4b"/></radialGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#71e0ff"/></marker>
+  </defs>
+  <rect width="1200" height="680" rx="30" fill="url(#space)"/>
+  <g fill="#f6f7ff" font-family="Inter,Arial,sans-serif">
+    <text x="60" y="65" font-size="36" font-weight="700">Detection is an inference chain</text>
+    <text x="60" y="102" font-size="20" fill="#b9c7ff">Ask what was measured before naming what was inferred.</text>
+  </g>
+  <g transform="translate(70 165)">
+    <rect width="245" height="390" rx="24" fill="#171a40" stroke="#6b73c8" stroke-width="2"/>
+    <text x="24" y="42" fill="#f6f7ff" font-family="Inter,Arial" font-size="24" font-weight="700">1 · Physical system</text>
+    <ellipse cx="125" cy="205" rx="90" ry="48" fill="none" stroke="#5964aa" stroke-width="3" stroke-dasharray="8 8"/>
+    <circle cx="125" cy="205" r="42" fill="url(#star)"/>
+    <circle cx="42" cy="190" r="12" fill="#71e0ff"/>
+    <path d="M45 260 C78 285 172 285 205 260" fill="none" stroke="#ff8f70" stroke-width="5"/>
+    <text x="26" y="325" fill="#b9c7ff" font-family="Inter,Arial" font-size="18">Planet blocks light</text>
+    <text x="26" y="355" fill="#b9c7ff" font-family="Inter,Arial" font-size="18">or moves its star</text>
+  </g>
+  <path d="M330 360 H405" stroke="#71e0ff" stroke-width="5" marker-end="url(#arrow)"/>
+  <g transform="translate(420 165)">
+    <rect width="300" height="390" rx="24" fill="#171a40" stroke="#6b73c8" stroke-width="2"/>
+    <text x="24" y="42" fill="#f6f7ff" font-family="Inter,Arial" font-size="24" font-weight="700">2 · Recorded signal</text>
+    <path d="M35 128 H105 L120 190 H180 L195 128 H265" fill="none" stroke="#71e0ff" stroke-width="6"/>
+    <text x="35" y="225" fill="#b9c7ff" font-family="Inter,Arial" font-size="18">Flux versus time</text>
+    <g transform="translate(35 270)">
+      <line x1="0" y1="0" x2="230" y2="0" stroke="#7380b7" stroke-width="2"/>
+      <line x1="55" y1="-22" x2="55" y2="22" stroke="#ff8f70" stroke-width="5"/>
+      <line x1="115" y1="-22" x2="115" y2="22" stroke="#f6f7ff" stroke-width="5"/>
+      <line x1="175" y1="-22" x2="175" y2="22" stroke="#71e0ff" stroke-width="5"/>
+      <path d="M115 -52 L95 -35 M115 -52 L135 -35" stroke="#ff8f70" stroke-width="3" fill="none"/>
+      <path d="M115 52 L95 35 M115 52 L135 35" stroke="#71e0ff" stroke-width="3" fill="none"/>
+    </g>
+    <text x="35" y="350" fill="#b9c7ff" font-family="Inter,Arial" font-size="18">Spectral shift versus time</text>
+  </g>
+  <path d="M735 360 H810" stroke="#71e0ff" stroke-width="5" marker-end="url(#arrow)"/>
+  <g transform="translate(825 165)">
+    <rect width="305" height="390" rx="24" fill="#171a40" stroke="#6b73c8" stroke-width="2"/>
+    <text x="24" y="42" fill="#f6f7ff" font-family="Inter,Arial" font-size="24" font-weight="700">3 · Tested claim</text>
+    <circle cx="52" cy="108" r="14" fill="#ffc857"/><text x="82" y="116" fill="#f6f7ff" font-family="Inter,Arial" font-size="19">Fit a physical model</text>
+    <circle cx="52" cy="174" r="14" fill="#71e0ff"/><text x="82" y="182" fill="#f6f7ff" font-family="Inter,Arial" font-size="19">Estimate uncertainty</text>
+    <circle cx="52" cy="240" r="14" fill="#ff8f70"/><text x="82" y="248" fill="#f6f7ff" font-family="Inter,Arial" font-size="19">Test false positives</text>
+    <circle cx="52" cy="306" r="14" fill="#9fe38f"/><text x="82" y="314" fill="#f6f7ff" font-family="Inter,Arial" font-size="19">Seek another signal</text>
+    <rect x="28" y="340" width="248" height="32" rx="16" fill="#2d3672"/>
+    <text x="152" y="363" text-anchor="middle" fill="#fff6b0" font-family="Inter,Arial" font-size="16" font-weight="700">candidate → validated claim</text>
+  </g>
+</svg>

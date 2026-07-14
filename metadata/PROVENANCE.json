@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "fig-detection-signal-chain",
+      "type": "image",
+      "mediaKind": "diagram",
+      "localPath": "assets/detection-signal-chain.svg",
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "slides/detecting-exoplanets.md"
+      ],
+      "title": "From an unseen planet to an evidence-based detection claim",
+      "creator": "Yu Wang",
+      "sourceUrl": null,
+      "license": "CC BY-SA 4.0",
+      "attribution": "Original accessible SVG diagram by Yu Wang for this package.",
+      "provenanceStatus": "self-generated",
+      "publicationStatus": "cleared",
+      "blockReason": null
+    },
+    {
+      "id": "fig-transit-light-curve",
+      "type": "image",
+      "mediaKind": "diagram",
+      "localPath": "assets/transit-light-curve.svg",
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "slides/detecting-exoplanets.md"
+      ],
+      "title": "Schematic transit geometry and light curve",
+      "creator": "Yu Wang",
+      "sourceUrl": null,
+      "license": "CC BY-SA 4.0",
+      "attribution": "Original accessible SVG diagram by Yu Wang for this package; explicitly schematic, not measured data.",
+      "provenanceStatus": "self-generated",
+      "publicationStatus": "cleared",
+      "blockReason": null
+    },
+    {
+      "id": "fig-radial-velocity-wobble",
+      "type": "image",
+      "mediaKind": "diagram",
+      "localPath": "assets/radial-velocity-wobble.svg",
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "slides/detecting-exoplanets.md"
+      ],
+      "title": "Stellar reflex motion and a radial-velocity curve",
+      "creator": "Yu Wang",
+      "sourceUrl": null,
+      "license": "CC BY-SA 4.0",
+      "attribution": "Original accessible SVG diagram by Yu Wang for this package; explicitly schematic, not measured data.",
+      "provenanceStatus": "self-generated",
+      "publicationStatus": "cleared",
+      "blockReason": null
+    },
+    {
+      "id": "photo-kepler-clean-room",
+      "type": "image",
+      "mediaKind": "photo",
+      "localPath": "assets/kepler-clean-room.jpg",
+      "usedIn": [
+        "study-guide/detecting-exoplanets.md",
+        "slides/detecting-exoplanets.md"
+      ],
+      "title": "Kepler in Astrotech's Hazardous Processing Facility",
+      "creator": "NASA / Troy Cryder",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kepler_in_Astrotech%27s_Hazardous_Processing_Facility_%28KSC-2009-1430%29.jpg",
+      "license": "Public domain",
+      "attribution": "NASA/Troy Cryder, Kepler in Astrotech's Hazardous Processing Facility; public domain; resized for this package.",
+      "provenanceStatus": "verified",
+      "publicationStatus": "cleared",
+      "blockReason": null,
+      "rightsEvidence": {
+        "evidenceType": "official-media-description-page",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File:Kepler_in_Astrotech%27s_Hazardous_Processing_Facility_%28KSC-2009-1430%29.jpg",
+        "verifiedAt": "2026-07-14",
+        "evidenceSnapshot": "metadata/evidence/media-photo-kepler-clean-room.html",
+        "evidenceSha256": "f2d262a0605c31539fa5a61bbfdbe69849cf3adcec17f885ca7adb2cf2d2a35f",
+        "evidenceRetrieval": {
+          "captureMode": "network",
+          "requestedUrl": "https://commons.wikimedia.org/wiki/File:Kepler_in_Astrotech%27s_Hazardous_Processing_Facility_%28KSC-2009-1430%29.jpg",
+          "finalUrl": "https://commons.wikimedia.org/wiki/File:Kepler_in_Astrotech%27s_Hazardous_Processing_Facility_%28KSC-2009-1430%29.jpg",
+          "redirectChain": [],
+          "retrievedAt": "2026-07-14T14:04:02.119Z",
+          "httpStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "byteLength": 106202,
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "evidenceCapture": {
+          "operator": {
+            "type": "automation",
+            "name": "Coursewerk Demo Builder"
+          },
+          "capturedAt": "2026-07-14T14:04:02.119Z",
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        }
+      }
+    },
+    {
+      "id": "fig-mass-radius-density",
+      "type": "image",
+      "mediaKind": "diagram",
+      "localPath": "assets/mass-radius-density.svg",
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "slides/characterizing-exoplanets.md"
+      ],
+      "title": "Combining mass and radius to infer mean density",
+      "creator": "Yu Wang",
+      "sourceUrl": null,
+      "license": "CC BY-SA 4.0",
+      "attribution": "Original accessible SVG diagram by Yu Wang for this package.",
+      "provenanceStatus": "self-generated",
+      "publicationStatus": "cleared",
+      "blockReason": null
+    },
+    {
+      "id": "fig-atmosphere-spectroscopy",
+      "type": "image",
+      "mediaKind": "diagram",
+      "localPath": "assets/atmosphere-spectroscopy.svg",
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "slides/characterizing-exoplanets.md"
+      ],
+      "title": "Transmission and secondary-eclipse spectroscopy",
+      "creator": "Yu Wang",
+      "sourceUrl": null,
+      "license": "CC BY-SA 4.0",
+      "attribution": "Original accessible SVG diagram by Yu Wang for this package.",
+      "provenanceStatus": "self-generated",
+      "publicationStatus": "cleared",
+      "blockReason": null
+    },
+    {
+      "id": "photo-jwst-primary-mirror",
+      "type": "image",
+      "mediaKind": "photo",
+      "localPath": "assets/jwst-primary-mirror.jpg",
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "slides/characterizing-exoplanets.md"
+      ],
+      "title": "NASA's James Webb Space Telescope primary mirror fully assembled",
+      "creator": "NASA Goddard / Chris Gunn",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_James_Webb_Space_Telescope_Primary_Mirror_Fully_Assembled_%2824722672281%29.jpg",
+      "license": "Public domain",
+      "attribution": "NASA/Goddard/Chris Gunn, James Webb Space Telescope primary mirror fully assembled; public domain; resized for this package.",
+      "provenanceStatus": "verified",
+      "publicationStatus": "cleared",
+      "blockReason": null,
+      "rightsEvidence": {
+        "evidenceType": "official-media-description-page",
+        "evidenceUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_James_Webb_Space_Telescope_Primary_Mirror_Fully_Assembled_%2824722672281%29.jpg",
+        "verifiedAt": "2026-07-14",
+        "evidenceSnapshot": "metadata/evidence/media-photo-jwst-primary-mirror.html",
+        "evidenceSha256": "4638d520d3f2ea1dc0158b20cc583122e70b5139db2ceac32274c3d6e168a223",
+        "evidenceRetrieval": {
+          "captureMode": "network",
+          "requestedUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_James_Webb_Space_Telescope_Primary_Mirror_Fully_Assembled_%2824722672281%29.jpg",
+          "finalUrl": "https://commons.wikimedia.org/wiki/File:NASA%27s_James_Webb_Space_Telescope_Primary_Mirror_Fully_Assembled_%2824722672281%29.jpg",
+          "redirectChain": [],
+          "retrievedAt": "2026-07-14T14:04:07.259Z",
+          "httpStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "byteLength": 125712,
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        },
+        "evidenceCapture": {
+          "operator": {
+            "type": "automation",
+            "name": "Coursewerk Demo Builder"
+          },
+          "capturedAt": "2026-07-14T14:04:07.259Z",
+          "tool": {
+            "name": "coursewerk",
+            "version": "v0.11.0"
+          }
+        }
+      }
+    },
+    {
+      "id": "fig-habitability-evidence-ladder",
+      "type": "image",
+      "mediaKind": "diagram",
+      "localPath": "assets/habitability-evidence-ladder.svg",
+      "usedIn": [
+        "study-guide/characterizing-exoplanets.md",
+        "slides/characterizing-exoplanets.md"
+      ],
+      "title": "Evidence ladder from measured signal to a life claim",
+      "creator": "Yu Wang",
+      "sourceUrl": null,
+      "license": "CC BY-SA 4.0",
+      "attribution": "Original accessible SVG diagram by Yu Wang for this package.",
+      "provenanceStatus": "self-generated",
+      "publicationStatus": "cleared",
+      "blockReason": null
+    }
+  ]
+}

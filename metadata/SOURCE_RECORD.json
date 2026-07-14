@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "sourceId": "wikipedia-doppler-spectroscopy",
+      "comparisonMode": "automatic",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Doppler_spectroscopy",
+      "retrievedAt": "2026-07-14T13:47:39.505Z",
+      "extractor": {
+        "tool": "wikipedia-action-api",
+        "version": "v0.11.0",
+        "schemaVersion": 1,
+        "sourceFormat": "mediawiki-json-extract"
+      },
+      "originalSha256": "79399bfa906d93bba2f0a7e77a7a095379b002f4ac7cd71df9d0d5d157ec9a14",
+      "textSha256": "0de1866fd0b483ac704756cef850078dcaba48395eb5e581758faa5aa7a1c7b3",
+      "wordCount": 1734,
+      "retrieval": {
+        "captureMode": "network",
+        "apiEndpoint": "https://en.wikipedia.org/w/api.php",
+        "requestedUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Doppler+spectroscopy&maxlag=5",
+        "finalUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Doppler+spectroscopy&maxlag=5",
+        "httpStatus": 200,
+        "contentType": "application/json; charset=utf-8",
+        "retrievedAt": "2026-07-14T13:47:39.505Z",
+        "byteLength": 13826,
+        "tool": {
+          "name": "coursewerk",
+          "version": "v0.11.0"
+        },
+        "pageId": 10932739,
+        "revisionId": 1349076316,
+        "revisionTimestamp": "2026-04-15T17:05:40Z",
+        "title": "Doppler spectroscopy",
+        "resolvedUrl": "https://en.wikipedia.org/wiki/Doppler_spectroscopy",
+        "permanentUrl": "https://en.wikipedia.org/w/index.php?title=Doppler_spectroscopy&oldid=1349076316"
+      }
+    },
+    {
+      "sourceId": "wikipedia-exoplanet",
+      "comparisonMode": "automatic",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Exoplanet",
+      "retrievedAt": "2026-07-14T13:47:39.079Z",
+      "extractor": {
+        "tool": "wikipedia-action-api",
+        "version": "v0.11.0",
+        "schemaVersion": 1,
+        "sourceFormat": "mediawiki-json-extract"
+      },
+      "originalSha256": "3cb58cbd42b4ab1ca1bd6b9420dee2f1830ec969fdba9b6c91f7cb0feb3d7ff7",
+      "textSha256": "ff01606ad0bffef136a1d364ab78b510d0aaf6ccff2b8c8d0c8d01e8eae4a74b",
+      "wordCount": 8185,
+      "retrieval": {
+        "captureMode": "network",
+        "apiEndpoint": "https://en.wikipedia.org/w/api.php",
+        "requestedUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Exoplanet&maxlag=5",
+        "finalUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Exoplanet&maxlag=5",
+        "httpStatus": 200,
+        "contentType": "application/json; charset=utf-8",
+        "retrievedAt": "2026-07-14T13:47:39.079Z",
+        "byteLength": 52558,
+        "tool": {
+          "name": "coursewerk",
+          "version": "v0.11.0"
+        },
+        "pageId": 9763,
+        "revisionId": 1364010659,
+        "revisionTimestamp": "2026-07-13T23:15:44Z",
+        "title": "Exoplanet",
+        "resolvedUrl": "https://en.wikipedia.org/wiki/Exoplanet",
+        "permanentUrl": "https://en.wikipedia.org/w/index.php?title=Exoplanet&oldid=1364010659"
+      }
+    },
+    {
+      "sourceId": "wikipedia-exoplanet-atmosphere",
+      "comparisonMode": "automatic",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Exoplanet_atmosphere",
+      "retrievedAt": "2026-07-14T13:47:39.899Z",
+      "extractor": {
+        "tool": "wikipedia-action-api",
+        "version": "v0.11.0",
+        "schemaVersion": 1,
+        "sourceFormat": "mediawiki-json-extract"
+      },
+      "originalSha256": "58e8230b6700a96b6319593b6b4637ddb2ab2080f023418d68f9a53d2d592699",
+      "textSha256": "2ae4dd559fe2c3c6b6ec2a010242d6f38b3d95fadfd88c7af6ff4d0f9ae0cd7c",
+      "wordCount": 5812,
+      "retrieval": {
+        "captureMode": "network",
+        "apiEndpoint": "https://en.wikipedia.org/w/api.php",
+        "requestedUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Exoplanet+atmosphere&maxlag=5",
+        "finalUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Exoplanet+atmosphere&maxlag=5",
+        "httpStatus": 200,
+        "contentType": "application/json; charset=utf-8",
+        "retrievedAt": "2026-07-14T13:47:39.899Z",
+        "byteLength": 37414,
+        "tool": {
+          "name": "coursewerk",
+          "version": "v0.11.0"
+        },
+        "pageId": 11346753,
+        "revisionId": 1356859957,
+        "revisionTimestamp": "2026-05-30T07:38:07Z",
+        "title": "Extraterrestrial atmosphere",
+        "resolvedUrl": "https://en.wikipedia.org/wiki/Extraterrestrial_atmosphere",
+        "permanentUrl": "https://en.wikipedia.org/w/index.php?title=Extraterrestrial_atmosphere&oldid=1356859957"
+      }
+    },
+    {
+      "sourceId": "wikipedia-exoplanet-detection",
+      "comparisonMode": "automatic",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets",
+      "retrievedAt": "2026-07-14T13:47:38.188Z",
+      "extractor": {
+        "tool": "wikipedia-action-api",
+        "version": "v0.11.0",
+        "schemaVersion": 1,
+        "sourceFormat": "mediawiki-json-extract"
+      },
+      "originalSha256": "3ca44e52fb8c0e36f80ca8b4156fadf04382efdeaa2a4888ee327224c7e85ab3",
+      "textSha256": "ce06c1c006e4c4f3d5af9eebd68345815256ee7f88af736c9a1fb7fb36534194",
+      "wordCount": 9653,
+      "retrieval": {
+        "captureMode": "network",
+        "apiEndpoint": "https://en.wikipedia.org/w/api.php",
+        "requestedUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Methods+of+detecting+exoplanets&maxlag=5",
+        "finalUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Methods+of+detecting+exoplanets&maxlag=5",
+        "httpStatus": 200,
+        "contentType": "application/json; charset=utf-8",
+        "retrievedAt": "2026-07-14T13:47:38.188Z",
+        "byteLength": 61897,
+        "tool": {
+          "name": "coursewerk",
+          "version": "v0.11.0"
+        },
+        "pageId": 7290120,
+        "revisionId": 1362953114,
+        "revisionTimestamp": "2026-07-07T04:13:13Z",
+        "title": "Methods of detecting exoplanets",
+        "resolvedUrl": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets",
+        "permanentUrl": "https://en.wikipedia.org/w/index.php?title=Methods_of_detecting_exoplanets&oldid=1362953114"
+      }
+    },
+    {
+      "sourceId": "wikipedia-habitable-zone",
+      "comparisonMode": "automatic",
+      "canonicalUrl": "https://en.wikipedia.org/wiki/Circumstellar_habitable_zone",
+      "retrievedAt": "2026-07-14T13:47:40.344Z",
+      "extractor": {
+        "tool": "wikipedia-action-api",
+        "version": "v0.11.0",
+        "schemaVersion": 1,
+        "sourceFormat": "mediawiki-json-extract"
+      },
+      "originalSha256": "fcea97d15e967f92049d1fc1b8eb9f4ac665ed61c541c996bc311d247c184b2e",
+      "textSha256": "3a2e9ceaf9a4e94548a70c95a7d71f9830ca0e7bfff10cec515e73ae7247cbde",
+      "wordCount": 6103,
+      "retrieval": {
+        "captureMode": "network",
+        "apiEndpoint": "https://en.wikipedia.org/w/api.php",
+        "requestedUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Circumstellar+habitable+zone&maxlag=5",
+        "finalUrl": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=extracts%7Crevisions&explaintext=1&rvprop=ids%7Ctimestamp&redirects=1&titles=Circumstellar+habitable+zone&maxlag=5",
+        "httpStatus": 200,
+        "contentType": "application/json; charset=utf-8",
+        "retrievedAt": "2026-07-14T13:47:40.344Z",
+        "byteLength": 40400,
+        "tool": {
+          "name": "coursewerk",
+          "version": "v0.11.0"
+        },
+        "pageId": 1072751,
+        "revisionId": 1364020518,
+        "revisionTimestamp": "2026-07-14T00:52:59Z",
+        "title": "Habitable zone",
+        "resolvedUrl": "https://en.wikipedia.org/wiki/Habitable_zone",
+        "permanentUrl": "https://en.wikipedia.org/w/index.php?title=Habitable_zone&oldid=1364020518"
+      }
+    }
+  ]
+}

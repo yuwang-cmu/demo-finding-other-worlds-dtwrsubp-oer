@@ -1,14 +1,27 @@
 {
   "schemaVersion": 2,
   "packageId": "pkg-finding-other-worlds-dtwrsubp",
-  "title": "(Demo) Finding Other Worlds",
-  "description": "",
-  "keywords": [],
-  "discipline": "chemistry",
-  "courseContext": {},
+  "title": "Finding Other Worlds: Signals, Models, and Exoplanets",
+  "description": "This is a demonstration course that shows what Coursewerk can produce; it is not a course package intended for direct use in real teaching. The two-chapter introductory astronomy demo first develops exoplanet detection as an inference problem built from transit and radial-velocity signals, geometry, noise, and selection effects. It then combines radius, mass, density, spectra, temperature, and orbital context to characterize distant worlds while separating measurable properties from model-dependent claims about habitability. Each chapter includes a concept map, accessible study guide, visual slide deck, assessment-design guide, worked practice set, and locally stored figures with complete provenance. It was produced by an AI agent following Coursewerk without human-authored lesson content or subject-matter editing; human involvement was limited to commissioning, pipeline audit, consistency checks, and publication oversight.",
+  "keywords": [
+    "exoplanets",
+    "astronomy",
+    "transit photometry",
+    "radial velocity",
+    "planetary density",
+    "atmospheres",
+    "habitability",
+    "scientific inference"
+  ],
+  "discipline": "Physics and astronomy",
+  "courseContext": {
+    "courseName": "Introduction to Astronomy",
+    "level": "introductory undergraduate",
+    "instructor": "Yu Wang (demo curator)",
+    "courseNumber": "Unassigned",
+    "department": "Physics and Astronomy"
+  },
   "license": "CC-BY-SA-4.0",
-  "unitTerm": "chapter",
-  "createdAt": "2026-07-14T14:37:26.785Z",
   "publicRepo": {
     "owner": "yuwang-cmu",
     "name": "demo-finding-other-worlds-dtwrsubp-oer"
@@ -16,5 +29,17 @@
   "privateRepo": {
     "owner": "yuwang-cmu",
     "name": "demo-finding-other-worlds-dtwrsubp-private"
-  }
+  },
+  "chapters": [
+    {
+      "slug": "detecting-exoplanets",
+      "title": "Detecting Exoplanets: Signals, Geometry, and Bias"
+    },
+    {
+      "slug": "characterizing-exoplanets",
+      "title": "Characterizing Worlds: Mass, Radius, Atmospheres, and Habitability"
+    }
+  ],
+  "unitTerm": "chapter",
+  "createdAt": "2026-07-14T00:00:00Z"
 }

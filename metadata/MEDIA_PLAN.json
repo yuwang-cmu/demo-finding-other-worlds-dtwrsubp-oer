@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "chapters": {
+    "detecting-exoplanets": {
+      "realImageDecision": "used",
+      "rationale": "A real pre-launch photograph of the Kepler spacecraft grounds the abstract idea of a many-star transit survey in actual observing hardware.",
+      "reviewedBy": "Yu Wang",
+      "reviewedAt": "2026-07-14"
+    },
+    "characterizing-exoplanets": {
+      "realImageDecision": "used",
+      "rationale": "A real Webb mirror-assembly photograph connects atmosphere spectroscopy to the scale and physical construction of the observing instrument.",
+      "reviewedBy": "Yu Wang",
+      "reviewedAt": "2026-07-14"
+    }
+  }
+}

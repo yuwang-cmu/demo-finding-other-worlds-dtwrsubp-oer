@@ -1,0 +1,1219 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-14T14:40:15.995Z",
+  "components": [
+    {
+      "id": "component:alembic.json",
+      "path": "alembic.json",
+      "type": "manifest",
+      "chapter": null,
+      "hash": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assessment-support/characterizing-exoplanets.md",
+      "path": "assessment-support/characterizing-exoplanets.md",
+      "type": "assessment-support",
+      "chapter": "characterizing-exoplanets",
+      "hash": "dbf1b1246bc37ad9ee4b57b541dd3d5d9d724df874bb5058808430ec05b07dbe",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:concepts/characterizing-exoplanets.md": "12fb89efbc5dec74e8c94d1e180cd0b258a60beac85819b9a093d5c229b50fbb",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+        "component:study-guide/characterizing-exoplanets.md": "8bd0498a51cdde8bd1c441a43643ec853fb7a75504a75067c7995ab3eb019e7b"
+      }
+    },
+    {
+      "id": "component:assessment-support/detecting-exoplanets.md",
+      "path": "assessment-support/detecting-exoplanets.md",
+      "type": "assessment-support",
+      "chapter": "detecting-exoplanets",
+      "hash": "04418fa0376165577d8f21b345bab6550d01ec6948010f42c729c0b6430c9f1b",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:concepts/detecting-exoplanets.md": "ea9267439d105df5db2d92a0449ea4f19b1295bf66dfe05eada70567b2e90be0",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+        "component:study-guide/detecting-exoplanets.md": "84fb3c76b69e59ba376b35c683c59071c7c565ee1c974cb73c9c67296189b551"
+      }
+    },
+    {
+      "id": "component:assets/atmosphere-spectroscopy.svg",
+      "path": "assets/atmosphere-spectroscopy.svg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "42e29f684c53ee7dcea1266426324eca757542e4dcd7351a014c3daa437b2265",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assets/detection-signal-chain.svg",
+      "path": "assets/detection-signal-chain.svg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "0d53145bcaa075fbe0dbfb6045c6007f38422602f04d3ecd5247d5e37ff02e05",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assets/habitability-evidence-ladder.svg",
+      "path": "assets/habitability-evidence-ladder.svg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "0b8552e94ced453572506f3ccdad7698c167ca8b203693d43198ecaa364f27dd",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assets/jwst-primary-mirror.jpg",
+      "path": "assets/jwst-primary-mirror.jpg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "5a6e586ae2499c7515594a0fd4e1adc34dd020dd705c359e69f5bb3b4fd6b41b",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assets/kepler-clean-room.jpg",
+      "path": "assets/kepler-clean-room.jpg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "a2c9f8beab7fcd8c622d4f87b352591784fa4fed713d075f605646d62a64bd95",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assets/mass-radius-density.svg",
+      "path": "assets/mass-radius-density.svg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "18698483666c736df1eaad1e14461e1a2282d3aa3419b58242943fe3a8be2e3f",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assets/radial-velocity-wobble.svg",
+      "path": "assets/radial-velocity-wobble.svg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "3522217fa5d19bbb16b64d008c549364f26a9c8e81bd1c920f94d45630a5668e",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:assets/transit-light-curve.svg",
+      "path": "assets/transit-light-curve.svg",
+      "type": "asset",
+      "chapter": null,
+      "hash": "5f0661af2d94f89baf92f40793b7369506345083b915051d9514eedb19bc9527",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:concepts/characterizing-exoplanets.md",
+      "path": "concepts/characterizing-exoplanets.md",
+      "type": "concepts",
+      "chapter": "characterizing-exoplanets",
+      "hash": "12fb89efbc5dec74e8c94d1e180cd0b258a60beac85819b9a093d5c229b50fbb",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:concepts/course.md": "adbd98cafafbdcf06e7e3a095ef90fc6ab76549856b61852799600fc82ac8e3e",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b"
+      }
+    },
+    {
+      "id": "component:concepts/course.md",
+      "path": "concepts/course.md",
+      "type": "concepts",
+      "chapter": null,
+      "hash": "adbd98cafafbdcf06e7e3a095ef90fc6ab76549856b61852799600fc82ac8e3e",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b"
+      }
+    },
+    {
+      "id": "component:concepts/detecting-exoplanets.md",
+      "path": "concepts/detecting-exoplanets.md",
+      "type": "concepts",
+      "chapter": "detecting-exoplanets",
+      "hash": "ea9267439d105df5db2d92a0449ea4f19b1295bf66dfe05eada70567b2e90be0",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:concepts/course.md": "adbd98cafafbdcf06e7e3a095ef90fc6ab76549856b61852799600fc82ac8e3e",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b"
+      }
+    },
+    {
+      "id": "component:LICENSE",
+      "path": "LICENSE",
+      "type": "license",
+      "chapter": null,
+      "hash": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/ATTRIBUTION.md",
+      "path": "metadata/ATTRIBUTION.md",
+      "type": "attribution",
+      "chapter": null,
+      "hash": "ef9d715fd682954fb0d93b780f4e52d026856cdcab41479780dde650260263b7",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assets/atmosphere-spectroscopy.svg": "42e29f684c53ee7dcea1266426324eca757542e4dcd7351a014c3daa437b2265",
+        "component:assets/detection-signal-chain.svg": "0d53145bcaa075fbe0dbfb6045c6007f38422602f04d3ecd5247d5e37ff02e05",
+        "component:assets/habitability-evidence-ladder.svg": "0b8552e94ced453572506f3ccdad7698c167ca8b203693d43198ecaa364f27dd",
+        "component:assets/jwst-primary-mirror.jpg": "5a6e586ae2499c7515594a0fd4e1adc34dd020dd705c359e69f5bb3b4fd6b41b",
+        "component:assets/kepler-clean-room.jpg": "a2c9f8beab7fcd8c622d4f87b352591784fa4fed713d075f605646d62a64bd95",
+        "component:assets/mass-radius-density.svg": "18698483666c736df1eaad1e14461e1a2282d3aa3419b58242943fe3a8be2e3f",
+        "component:assets/radial-velocity-wobble.svg": "3522217fa5d19bbb16b64d008c549364f26a9c8e81bd1c920f94d45630a5668e",
+        "component:assets/transit-light-curve.svg": "5f0661af2d94f89baf92f40793b7369506345083b915051d9514eedb19bc9527",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/PROVENANCE.json": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065"
+      }
+    },
+    {
+      "id": "component:metadata/evidence/media-photo-jwst-primary-mirror.html",
+      "path": "metadata/evidence/media-photo-jwst-primary-mirror.html",
+      "type": "support",
+      "chapter": null,
+      "hash": "4638d520d3f2ea1dc0158b20cc583122e70b5139db2ceac32274c3d6e168a223",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/evidence/media-photo-kepler-clean-room.html",
+      "path": "metadata/evidence/media-photo-kepler-clean-room.html",
+      "type": "support",
+      "chapter": null,
+      "hash": "f2d262a0605c31539fa5a61bbfdbe69849cf3adcec17f885ca7adb2cf2d2a35f",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/evidence/wikipedia-exoplanet-detection.html",
+      "path": "metadata/evidence/wikipedia-exoplanet-detection.html",
+      "type": "support",
+      "chapter": null,
+      "hash": "25ef64cde47d2aad2a79d7479e8d30f2d734ade060897a785d84b576f440f5e3",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/FOUNDATION.json",
+      "path": "metadata/FOUNDATION.json",
+      "type": "foundation",
+      "chapter": null,
+      "hash": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+      "dependencies": {}
+    },
+    {
+      "id": "component:metadata/KEY_FACT_REVIEW.json",
+      "path": "metadata/KEY_FACT_REVIEW.json",
+      "type": "review",
+      "chapter": null,
+      "hash": "43beacf65fc314eca8a272771f3e2d938e64373aba17d99741dc6d5bf8391e64",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assessment-support/characterizing-exoplanets.md": "dbf1b1246bc37ad9ee4b57b541dd3d5d9d724df874bb5058808430ec05b07dbe",
+        "component:assessment-support/detecting-exoplanets.md": "04418fa0376165577d8f21b345bab6550d01ec6948010f42c729c0b6430c9f1b",
+        "component:concepts/characterizing-exoplanets.md": "12fb89efbc5dec74e8c94d1e180cd0b258a60beac85819b9a093d5c229b50fbb",
+        "component:concepts/course.md": "adbd98cafafbdcf06e7e3a095ef90fc6ab76549856b61852799600fc82ac8e3e",
+        "component:concepts/detecting-exoplanets.md": "ea9267439d105df5db2d92a0449ea4f19b1295bf66dfe05eada70567b2e90be0",
+        "component:LICENSE": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2",
+        "component:metadata/ATTRIBUTION.md": "ef9d715fd682954fb0d93b780f4e52d026856cdcab41479780dde650260263b7",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/PROVENANCE.json": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+        "component:practice/characterizing-exoplanets.md": "dbb8597658f07aa7a694a57804099d2844b9e1ff4e4af7c3178061be646ee007",
+        "component:practice/detecting-exoplanets.md": "d3eb5a5fd54f2523ddf8c0f3c16b11de59493ca703d1bae4a66145bd0e7e26f5",
+        "component:slides/characterizing-exoplanets.md": "ad4acb1210a1b2915943a76d6c9780acd07f404c84c08cc7f9404a2d2a0eddc9",
+        "component:slides/detecting-exoplanets.md": "4d4c33552bf84c2dca5567286dad5a7fe80d3d01c0a6a4a36f45bbe99f85c266",
+        "component:study-guide/characterizing-exoplanets.md": "8bd0498a51cdde8bd1c441a43643ec853fb7a75504a75067c7995ab3eb019e7b",
+        "component:study-guide/detecting-exoplanets.md": "84fb3c76b69e59ba376b35c683c59071c7c565ee1c974cb73c9c67296189b551"
+      }
+    },
+    {
+      "id": "component:metadata/MEDIA_PLAN.json",
+      "path": "metadata/MEDIA_PLAN.json",
+      "type": "support",
+      "chapter": null,
+      "hash": "6ed1c5108d33f767f71563a16e966efb7148ff1e7767d6a62d0f2542d1031167",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/preflight/wikipedia-doppler-spectroscopy.json",
+      "path": "metadata/preflight/wikipedia-doppler-spectroscopy.json",
+      "type": "support",
+      "chapter": null,
+      "hash": "e7b2938d1d970ab28a04226bde67d634ea352f71650b2133ae2950d8a24b1813",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/preflight/wikipedia-exoplanet-atmosphere.json",
+      "path": "metadata/preflight/wikipedia-exoplanet-atmosphere.json",
+      "type": "support",
+      "chapter": null,
+      "hash": "5e70b3069e0a075977b022afe01fd054134f69e309514c16713ec282b166f409",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/preflight/wikipedia-exoplanet-detection.json",
+      "path": "metadata/preflight/wikipedia-exoplanet-detection.json",
+      "type": "support",
+      "chapter": null,
+      "hash": "43ff53afa9ebf9da6e5a4890ec6f12d2f6ba907eaff654bd3298ecb540095344",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/preflight/wikipedia-exoplanet.json",
+      "path": "metadata/preflight/wikipedia-exoplanet.json",
+      "type": "support",
+      "chapter": null,
+      "hash": "62a6a996dcf2d701cadb1e5fbe440914602e2613cf5ab0e6690a4b44b81d8a92",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/preflight/wikipedia-habitable-zone.json",
+      "path": "metadata/preflight/wikipedia-habitable-zone.json",
+      "type": "support",
+      "chapter": null,
+      "hash": "e0b5c67267b86ffad4496b9eb3fcd4a3dcd484852767e92f13c6ef95c6a0dde3",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/PRESENTATION.json",
+      "path": "metadata/PRESENTATION.json",
+      "type": "support",
+      "chapter": null,
+      "hash": "031e21abe54e9660e03cfb4018e2bbe1ee229bf377f9d986045137cfa8ad14ab",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/PROVENANCE.json",
+      "path": "metadata/PROVENANCE.json",
+      "type": "provenance",
+      "chapter": null,
+      "hash": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/SOURCE_RECORD.json",
+      "path": "metadata/SOURCE_RECORD.json",
+      "type": "source-record",
+      "chapter": null,
+      "hash": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+      "dependencies": {
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:metadata/VISUAL_REVIEW.json",
+      "path": "metadata/VISUAL_REVIEW.json",
+      "type": "review",
+      "chapter": null,
+      "hash": "b6d07f8d54e560b5e339435d6b0d37054fed132e5bf6798fb602aaf8f62ee1f5",
+      "dependencies": {
+        "component:assets/atmosphere-spectroscopy.svg": "42e29f684c53ee7dcea1266426324eca757542e4dcd7351a014c3daa437b2265",
+        "component:assets/detection-signal-chain.svg": "0d53145bcaa075fbe0dbfb6045c6007f38422602f04d3ecd5247d5e37ff02e05",
+        "component:assets/habitability-evidence-ladder.svg": "0b8552e94ced453572506f3ccdad7698c167ca8b203693d43198ecaa364f27dd",
+        "component:assets/jwst-primary-mirror.jpg": "5a6e586ae2499c7515594a0fd4e1adc34dd020dd705c359e69f5bb3b4fd6b41b",
+        "component:assets/kepler-clean-room.jpg": "a2c9f8beab7fcd8c622d4f87b352591784fa4fed713d075f605646d62a64bd95",
+        "component:assets/mass-radius-density.svg": "18698483666c736df1eaad1e14461e1a2282d3aa3419b58242943fe3a8be2e3f",
+        "component:assets/radial-velocity-wobble.svg": "3522217fa5d19bbb16b64d008c549364f26a9c8e81bd1c920f94d45630a5668e",
+        "component:assets/transit-light-curve.svg": "5f0661af2d94f89baf92f40793b7369506345083b915051d9514eedb19bc9527",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:practice/characterizing-exoplanets.md": "dbb8597658f07aa7a694a57804099d2844b9e1ff4e4af7c3178061be646ee007",
+        "component:practice/detecting-exoplanets.md": "d3eb5a5fd54f2523ddf8c0f3c16b11de59493ca703d1bae4a66145bd0e7e26f5",
+        "component:slides/characterizing-exoplanets.md": "ad4acb1210a1b2915943a76d6c9780acd07f404c84c08cc7f9404a2d2a0eddc9",
+        "component:slides/detecting-exoplanets.md": "4d4c33552bf84c2dca5567286dad5a7fe80d3d01c0a6a4a36f45bbe99f85c266",
+        "component:study-guide/characterizing-exoplanets.md": "8bd0498a51cdde8bd1c441a43643ec853fb7a75504a75067c7995ab3eb019e7b",
+        "component:study-guide/detecting-exoplanets.md": "84fb3c76b69e59ba376b35c683c59071c7c565ee1c974cb73c9c67296189b551"
+      }
+    },
+    {
+      "id": "component:practice/characterizing-exoplanets.md",
+      "path": "practice/characterizing-exoplanets.md",
+      "type": "practice",
+      "chapter": "characterizing-exoplanets",
+      "hash": "dbb8597658f07aa7a694a57804099d2844b9e1ff4e4af7c3178061be646ee007",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assessment-support/characterizing-exoplanets.md": "dbf1b1246bc37ad9ee4b57b541dd3d5d9d724df874bb5058808430ec05b07dbe",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+        "component:study-guide/characterizing-exoplanets.md": "8bd0498a51cdde8bd1c441a43643ec853fb7a75504a75067c7995ab3eb019e7b"
+      }
+    },
+    {
+      "id": "component:practice/detecting-exoplanets.md",
+      "path": "practice/detecting-exoplanets.md",
+      "type": "practice",
+      "chapter": "detecting-exoplanets",
+      "hash": "d3eb5a5fd54f2523ddf8c0f3c16b11de59493ca703d1bae4a66145bd0e7e26f5",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assessment-support/detecting-exoplanets.md": "04418fa0376165577d8f21b345bab6550d01ec6948010f42c729c0b6430c9f1b",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+        "component:study-guide/detecting-exoplanets.md": "84fb3c76b69e59ba376b35c683c59071c7c565ee1c974cb73c9c67296189b551"
+      }
+    },
+    {
+      "id": "component:README.md",
+      "path": "README.md",
+      "type": "readme",
+      "chapter": null,
+      "hash": "4e5d30b6206401fa1637f858475e611b453c61657e2b5a18e200c19f69de99b1",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b"
+      }
+    },
+    {
+      "id": "component:slides/characterizing-exoplanets.md",
+      "path": "slides/characterizing-exoplanets.md",
+      "type": "slides",
+      "chapter": "characterizing-exoplanets",
+      "hash": "ad4acb1210a1b2915943a76d6c9780acd07f404c84c08cc7f9404a2d2a0eddc9",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assets/atmosphere-spectroscopy.svg": "42e29f684c53ee7dcea1266426324eca757542e4dcd7351a014c3daa437b2265",
+        "component:assets/habitability-evidence-ladder.svg": "0b8552e94ced453572506f3ccdad7698c167ca8b203693d43198ecaa364f27dd",
+        "component:assets/jwst-primary-mirror.jpg": "5a6e586ae2499c7515594a0fd4e1adc34dd020dd705c359e69f5bb3b4fd6b41b",
+        "component:assets/mass-radius-density.svg": "18698483666c736df1eaad1e14461e1a2282d3aa3419b58242943fe3a8be2e3f",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/PROVENANCE.json": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+        "component:study-guide/characterizing-exoplanets.md": "8bd0498a51cdde8bd1c441a43643ec853fb7a75504a75067c7995ab3eb019e7b"
+      }
+    },
+    {
+      "id": "component:slides/detecting-exoplanets.md",
+      "path": "slides/detecting-exoplanets.md",
+      "type": "slides",
+      "chapter": "detecting-exoplanets",
+      "hash": "4d4c33552bf84c2dca5567286dad5a7fe80d3d01c0a6a4a36f45bbe99f85c266",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assets/detection-signal-chain.svg": "0d53145bcaa075fbe0dbfb6045c6007f38422602f04d3ecd5247d5e37ff02e05",
+        "component:assets/kepler-clean-room.jpg": "a2c9f8beab7fcd8c622d4f87b352591784fa4fed713d075f605646d62a64bd95",
+        "component:assets/radial-velocity-wobble.svg": "3522217fa5d19bbb16b64d008c549364f26a9c8e81bd1c920f94d45630a5668e",
+        "component:assets/transit-light-curve.svg": "5f0661af2d94f89baf92f40793b7369506345083b915051d9514eedb19bc9527",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/PROVENANCE.json": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b",
+        "component:study-guide/detecting-exoplanets.md": "84fb3c76b69e59ba376b35c683c59071c7c565ee1c974cb73c9c67296189b551"
+      }
+    },
+    {
+      "id": "component:study-guide/characterizing-exoplanets.md",
+      "path": "study-guide/characterizing-exoplanets.md",
+      "type": "study-guide",
+      "chapter": "characterizing-exoplanets",
+      "hash": "8bd0498a51cdde8bd1c441a43643ec853fb7a75504a75067c7995ab3eb019e7b",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assets/atmosphere-spectroscopy.svg": "42e29f684c53ee7dcea1266426324eca757542e4dcd7351a014c3daa437b2265",
+        "component:assets/habitability-evidence-ladder.svg": "0b8552e94ced453572506f3ccdad7698c167ca8b203693d43198ecaa364f27dd",
+        "component:assets/jwst-primary-mirror.jpg": "5a6e586ae2499c7515594a0fd4e1adc34dd020dd705c359e69f5bb3b4fd6b41b",
+        "component:assets/mass-radius-density.svg": "18698483666c736df1eaad1e14461e1a2282d3aa3419b58242943fe3a8be2e3f",
+        "component:concepts/characterizing-exoplanets.md": "12fb89efbc5dec74e8c94d1e180cd0b258a60beac85819b9a093d5c229b50fbb",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/PROVENANCE.json": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b"
+      }
+    },
+    {
+      "id": "component:study-guide/detecting-exoplanets.md",
+      "path": "study-guide/detecting-exoplanets.md",
+      "type": "study-guide",
+      "chapter": "detecting-exoplanets",
+      "hash": "84fb3c76b69e59ba376b35c683c59071c7c565ee1c974cb73c9c67296189b551",
+      "dependencies": {
+        "component:alembic.json": "c9b44adef12773529d1b26610439943b0d99c6a16fb94b84e2d5f7a7319133e2",
+        "component:assets/detection-signal-chain.svg": "0d53145bcaa075fbe0dbfb6045c6007f38422602f04d3ecd5247d5e37ff02e05",
+        "component:assets/kepler-clean-room.jpg": "a2c9f8beab7fcd8c622d4f87b352591784fa4fed713d075f605646d62a64bd95",
+        "component:assets/radial-velocity-wobble.svg": "3522217fa5d19bbb16b64d008c549364f26a9c8e81bd1c920f94d45630a5668e",
+        "component:assets/transit-light-curve.svg": "5f0661af2d94f89baf92f40793b7369506345083b915051d9514eedb19bc9527",
+        "component:concepts/detecting-exoplanets.md": "ea9267439d105df5db2d92a0449ea4f19b1295bf66dfe05eada70567b2e90be0",
+        "component:metadata/FOUNDATION.json": "514b67b77e22dbe91a5de819db77a42fce74c3f3f28dfa46d3a441fc3135394b",
+        "component:metadata/PROVENANCE.json": "a17dfdd19601418576921f95cb9dcfb33736c162196606e3f3e044a70c9ac065",
+        "component:metadata/SOURCE_RECORD.json": "899281d9d8aadf49f05134bb93072073e2b247b9d7aecb2c6ac1cf74ab224f9b"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "from": "component:alembic.json",
+      "to": "component:assessment-support/characterizing-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:assessment-support/detecting-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:concepts/characterizing-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:concepts/course.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:concepts/detecting-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:LICENSE",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "output-license declaration is rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:practice/characterizing-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:practice/detecting-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:README.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:alembic.json",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "manifest identity/scope/license constrains component"
+    },
+    {
+      "from": "component:assessment-support/characterizing-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:assessment-support/characterizing-exoplanets.md",
+      "to": "component:practice/characterizing-exoplanets.md",
+      "reason": "practice instantiates assessment design"
+    },
+    {
+      "from": "component:assessment-support/detecting-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:assessment-support/detecting-exoplanets.md",
+      "to": "component:practice/detecting-exoplanets.md",
+      "reason": "practice instantiates assessment design"
+    },
+    {
+      "from": "component:assets/atmosphere-spectroscopy.svg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/atmosphere-spectroscopy.svg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/atmosphere-spectroscopy.svg",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/atmosphere-spectroscopy.svg",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/detection-signal-chain.svg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/detection-signal-chain.svg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/detection-signal-chain.svg",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/detection-signal-chain.svg",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/habitability-evidence-ladder.svg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/habitability-evidence-ladder.svg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/habitability-evidence-ladder.svg",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/habitability-evidence-ladder.svg",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/jwst-primary-mirror.jpg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/jwst-primary-mirror.jpg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/jwst-primary-mirror.jpg",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/jwst-primary-mirror.jpg",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/kepler-clean-room.jpg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/kepler-clean-room.jpg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/kepler-clean-room.jpg",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/kepler-clean-room.jpg",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/mass-radius-density.svg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/mass-radius-density.svg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/mass-radius-density.svg",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/mass-radius-density.svg",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/radial-velocity-wobble.svg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/radial-velocity-wobble.svg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/radial-velocity-wobble.svg",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/radial-velocity-wobble.svg",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/transit-light-curve.svg",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/transit-light-curve.svg",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "visual asset must be re-reviewed after change"
+    },
+    {
+      "from": "component:assets/transit-light-curve.svg",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:assets/transit-light-curve.svg",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "component embeds/references asset"
+    },
+    {
+      "from": "component:concepts/characterizing-exoplanets.md",
+      "to": "component:assessment-support/characterizing-exoplanets.md",
+      "reason": "chapter objectives drive assessment"
+    },
+    {
+      "from": "component:concepts/characterizing-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:concepts/characterizing-exoplanets.md",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "chapter concepts drive study guide"
+    },
+    {
+      "from": "component:concepts/course.md",
+      "to": "component:concepts/characterizing-exoplanets.md",
+      "reason": "course logic constrains chapter logic"
+    },
+    {
+      "from": "component:concepts/course.md",
+      "to": "component:concepts/detecting-exoplanets.md",
+      "reason": "course logic constrains chapter logic"
+    },
+    {
+      "from": "component:concepts/course.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:concepts/detecting-exoplanets.md",
+      "to": "component:assessment-support/detecting-exoplanets.md",
+      "reason": "chapter objectives drive assessment"
+    },
+    {
+      "from": "component:concepts/detecting-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:concepts/detecting-exoplanets.md",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "chapter concepts drive study guide"
+    },
+    {
+      "from": "component:LICENSE",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "canonical output-license text is rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:metadata/ATTRIBUTION.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "public attribution obligations are rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:alembic.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assessment-support/characterizing-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assessment-support/detecting-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/atmosphere-spectroscopy.svg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/detection-signal-chain.svg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/habitability-evidence-ladder.svg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/jwst-primary-mirror.jpg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/kepler-clean-room.jpg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/mass-radius-density.svg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/radial-velocity-wobble.svg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:assets/transit-light-curve.svg",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:concepts/characterizing-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:concepts/course.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:concepts/detecting-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:LICENSE",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/evidence/media-photo-jwst-primary-mirror.html",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/evidence/media-photo-kepler-clean-room.html",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/evidence/wikipedia-exoplanet-detection.html",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/MEDIA_PLAN.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/preflight/wikipedia-doppler-spectroscopy.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/preflight/wikipedia-exoplanet-atmosphere.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/preflight/wikipedia-exoplanet-detection.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/preflight/wikipedia-exoplanet.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/preflight/wikipedia-habitable-zone.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/PRESENTATION.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/PROVENANCE.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/SOURCE_RECORD.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:practice/characterizing-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:practice/detecting-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:README.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/FOUNDATION.json",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "foundation facts constrain component"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:metadata/ATTRIBUTION.md",
+      "reason": "human attribution mirrors provenance"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "media provenance is rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "provenance item fig-atmosphere-spectroscopy constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "provenance item fig-habitability-evidence-ladder constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "provenance item fig-mass-radius-density constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "provenance item photo-jwst-primary-mirror constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "provenance item fig-detection-signal-chain constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "provenance item fig-radial-velocity-wobble constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "provenance item fig-transit-light-curve constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "provenance item photo-kepler-clean-room constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "provenance item fig-atmosphere-spectroscopy constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "provenance item fig-habitability-evidence-ladder constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "provenance item fig-mass-radius-density constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "provenance item photo-jwst-primary-mirror constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "provenance item fig-detection-signal-chain constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "provenance item fig-radial-velocity-wobble constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "provenance item fig-transit-light-curve constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/PROVENANCE.json",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "provenance item photo-kepler-clean-room constrains incorporating document"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:assessment-support/characterizing-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:assessment-support/detecting-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:concepts/characterizing-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:concepts/course.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:concepts/detecting-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "source revisions are rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:practice/characterizing-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:practice/detecting-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:study-guide/characterizing-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:metadata/SOURCE_RECORD.json",
+      "to": "component:study-guide/detecting-exoplanets.md",
+      "reason": "revision-bound sources constrain teaching content"
+    },
+    {
+      "from": "component:practice/characterizing-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:practice/characterizing-exoplanets.md",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "carrier source must be visually re-reviewed after change"
+    },
+    {
+      "from": "component:practice/detecting-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:practice/detecting-exoplanets.md",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "carrier source must be visually re-reviewed after change"
+    },
+    {
+      "from": "component:slides/characterizing-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:slides/characterizing-exoplanets.md",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "carrier source must be visually re-reviewed after change"
+    },
+    {
+      "from": "component:slides/detecting-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:slides/detecting-exoplanets.md",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "carrier source must be visually re-reviewed after change"
+    },
+    {
+      "from": "component:study-guide/characterizing-exoplanets.md",
+      "to": "component:assessment-support/characterizing-exoplanets.md",
+      "reason": "terminology/examples constrain assessment"
+    },
+    {
+      "from": "component:study-guide/characterizing-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:study-guide/characterizing-exoplanets.md",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "carrier source must be visually re-reviewed after change"
+    },
+    {
+      "from": "component:study-guide/characterizing-exoplanets.md",
+      "to": "component:practice/characterizing-exoplanets.md",
+      "reason": "practice must remain consistent with teaching content"
+    },
+    {
+      "from": "component:study-guide/characterizing-exoplanets.md",
+      "to": "component:slides/characterizing-exoplanets.md",
+      "reason": "slides derive from study guide"
+    },
+    {
+      "from": "component:study-guide/detecting-exoplanets.md",
+      "to": "component:assessment-support/detecting-exoplanets.md",
+      "reason": "terminology/examples constrain assessment"
+    },
+    {
+      "from": "component:study-guide/detecting-exoplanets.md",
+      "to": "component:metadata/KEY_FACT_REVIEW.json",
+      "reason": "teaching content must be rechecked in the key-fact critique"
+    },
+    {
+      "from": "component:study-guide/detecting-exoplanets.md",
+      "to": "component:metadata/VISUAL_REVIEW.json",
+      "reason": "carrier source must be visually re-reviewed after change"
+    },
+    {
+      "from": "component:study-guide/detecting-exoplanets.md",
+      "to": "component:practice/detecting-exoplanets.md",
+      "reason": "practice must remain consistent with teaching content"
+    },
+    {
+      "from": "component:study-guide/detecting-exoplanets.md",
+      "to": "component:slides/detecting-exoplanets.md",
+      "reason": "slides derive from study guide"
+    }
+  ]
+}

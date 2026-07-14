@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "sourceId": "wikipedia-exoplanet",
+  "sourceBindingSha256": "f068bb84582228fb12296f2ccef8c47264c7c3fa4f1a63b53b399e503a551c94",
+  "policyId": "english-wikipedia-text",
+  "evidence": {
+    "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+    "snapshot": "metadata/evidence/wikipedia-exoplanet-detection.html",
+    "sha256": "25ef64cde47d2aad2a79d7479e8d30f2d734ade060897a785d84b576f440f5e3",
+    "retrieval": {
+      "captureMode": "network",
+      "requestedUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "finalUrl": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "redirectChain": [],
+      "retrievedAt": "2026-07-14T13:45:37.818Z",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "byteLength": 152376,
+      "tool": {
+        "name": "coursewerk",
+        "version": "v0.11.0"
+      }
+    }
+  },
+  "operator": {
+    "type": "automation",
+    "name": "Coursewerk Demo Builder"
+  },
+  "processUseReview": {
+    "schemaVersion": 1,
+    "scannedAt": "2026-07-14T13:45:37.818Z",
+    "status": "no-notice-detected",
+    "legalEffectDetermined": false,
+    "notices": []
+  },
+  "noticeReviewComplete": true,
+  "policyChecksPassed": true,
+  "status": "cleared",
+  "warnings": [],
+  "blockers": [],
+  "generatedAt": "2026-07-14T13:45:37.818Z"
+}

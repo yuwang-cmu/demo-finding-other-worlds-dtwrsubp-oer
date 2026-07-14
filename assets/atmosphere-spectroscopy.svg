@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 650" role="img" aria-labelledby="title desc">
+  <title id="title">Transmission and secondary-eclipse spectroscopy</title>
+  <desc id="desc">During transit, some starlight passes through a planet atmosphere, making the planet appear slightly larger at wavelengths absorbed by the atmosphere. During secondary eclipse, subtracting star-only light from star-plus-planet light isolates a small planetary contribution. Both paths lead to model comparison rather than a direct inventory.</desc>
+  <defs><radialGradient id="s"><stop stop-color="#fff6b0"/><stop offset=".6" stop-color="#ffc857"/><stop offset="1" stop-color="#f08a4b"/></radialGradient><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#71e0ff"/></marker></defs>
+  <rect width="1150" height="650" rx="30" fill="#111433"/>
+  <text x="55" y="60" fill="#f6f7ff" font-family="Inter,Arial" font-size="34" font-weight="700">Atmospheres are inferred from changing planet–star contrast</text>
+  <g font-family="Inter,Arial">
+    <g transform="translate(55 110)">
+      <rect width="470" height="430" rx="24" fill="#171a40" stroke="#6b73c8" stroke-width="2"/>
+      <text x="28" y="44" fill="#f6f7ff" font-size="24" font-weight="700">Transit: filtered starlight</text>
+      <circle cx="150" cy="190" r="105" fill="url(#s)"/>
+      <circle cx="150" cy="190" r="39" fill="#111433" stroke="#71e0ff" stroke-width="11" opacity=".95"/>
+      <path d="M0 165 H110 M190 165 H330" stroke="#fff6b0" stroke-width="5"/>
+      <path d="M0 190 H100 M200 190 H330" stroke="#ff8f70" stroke-width="5"/>
+      <path d="M0 215 H105 M195 215 H330" stroke="#71e0ff" stroke-width="5"/>
+      <path d="M330 190 H425" stroke="#71e0ff" stroke-width="5" marker-end="url(#a)"/>
+      <text x="28" y="330" fill="#b9c7ff" font-size="18">Absorption changes the effective</text>
+      <text x="28" y="358" fill="#b9c7ff" font-size="18">planet radius with wavelength.</text>
+      <text x="28" y="402" fill="#fff6b0" font-size="17">Compare wavelength-dependent transit depth.</text>
+    </g>
+    <g transform="translate(625 110)">
+      <rect width="470" height="430" rx="24" fill="#171a40" stroke="#6b73c8" stroke-width="2"/>
+      <text x="28" y="44" fill="#f6f7ff" font-size="24" font-weight="700">Secondary eclipse: difference</text>
+      <g transform="translate(35 85)"><circle cx="70" cy="75" r="55" fill="url(#s)"/><circle cx="145" cy="75" r="20" fill="#71e0ff"/><text x="105" y="160" text-anchor="middle" fill="#b9c7ff" font-size="16">star + planet</text></g>
+      <text x="222" y="165" fill="#f6f7ff" font-size="34">−</text>
+      <g transform="translate(260 85)"><circle cx="70" cy="75" r="55" fill="url(#s)"/><circle cx="88" cy="75" r="20" fill="#111433" opacity=".9"/><text x="70" y="160" text-anchor="middle" fill="#b9c7ff" font-size="16">star only</text></g>
+      <text x="405" y="165" fill="#f6f7ff" font-size="34">=</text>
+      <path d="M35 305 C78 260 115 350 155 300 C200 245 245 342 290 292 C330 250 365 325 410 275" fill="none" stroke="#ff8f70" stroke-width="6"/>
+      <text x="28" y="358" fill="#b9c7ff" font-size="18">The difference constrains emitted</text>
+      <text x="28" y="386" fill="#b9c7ff" font-size="18">and reflected planetary light.</text>
+    </g>
+  </g>
+  <rect x="250" y="570" width="650" height="52" rx="16" fill="#38284c" stroke="#ff8f70"/>
+  <text x="575" y="603" text-anchor="middle" fill="#ffcfbf" font-family="Inter,Arial" font-size="18">Clouds, overlapping absorption, chemistry, temperature, and limited wavelengths can produce model degeneracy.</text>
+</svg>
