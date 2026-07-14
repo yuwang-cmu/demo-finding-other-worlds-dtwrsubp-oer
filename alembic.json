@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "packageId": "pkg-finding-other-worlds-dtwrsubp",
+  "title": "(Demo) Finding Other Worlds",
+  "description": "",
+  "keywords": [],
+  "discipline": "chemistry",
+  "courseContext": {},
+  "license": "CC-BY-SA-4.0",
+  "unitTerm": "chapter",
+  "createdAt": "2026-07-14T14:37:26.785Z",
+  "publicRepo": {
+    "owner": "yuwang-cmu",
+    "name": "demo-finding-other-worlds-dtwrsubp-oer"
+  },
+  "privateRepo": {
+    "owner": "yuwang-cmu",
+    "name": "demo-finding-other-worlds-dtwrsubp-private"
+  }
+}
