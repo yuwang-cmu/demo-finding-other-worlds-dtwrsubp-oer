@@ -56,7 +56,7 @@ flowchart LR
 <!-- slide main-side 3/2 -->
 ## Two methods unlock a third property
 <!-- @main -->
-![Mass and radius combining into mean density and broad interior clues](../assets/mass-radius-density.svg =650x)
+![Mass and radius combining into mean density and broad interior clues](https://alembic.orz.how/d/doc-9ic6qdahxywj =650x)
 <!-- @side -->
 - transit + star → $R$
 - radial velocity + orbit → $M$
@@ -157,7 +157,7 @@ day–night energy transport
 <!-- slide main-side 3/2 -->
 ## Two geometries isolate small signals
 <!-- @main -->
-![Transmission and secondary-eclipse spectroscopy](../assets/atmosphere-spectroscopy.svg =660x)
+![Transmission and secondary-eclipse spectroscopy](https://alembic.orz.how/d/doc-dc18sm0ivs1e =660x)
 <!-- @side -->
 **Transit:** wavelength-dependent effective radius
 
@@ -168,7 +168,7 @@ day–night energy transport
 <!-- slide main-side -->
 ## Instruments make the comparison possible
 <!-- @main -->
-![Assembled James Webb Space Telescope primary mirror](../assets/jwst-primary-mirror.jpg =640x)
+![Assembled James Webb Space Telescope primary mirror](https://alembic.orz.how/d/doc-yyc1r3efqryb =640x)
 <!-- @side -->
 - segmented 6.5 m primary mirror
 - light collection enables sensitive spectroscopy
@@ -212,7 +212,7 @@ temperature and chemistry matter
 <!-- slide main-side 3/2 -->
 ## Claim strength has levels
 <!-- @main -->
-![Evidence ladder from recorded signal to possible evidence of life](../assets/habitability-evidence-ladder.svg =670x)
+![Evidence ladder from recorded signal to possible evidence of life](https://alembic.orz.how/d/doc-8tjhq2wv6xik =670x)
 <!-- @side -->
 1. recorded signal
 2. inferred property

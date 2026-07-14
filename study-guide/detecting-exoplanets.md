@@ -53,7 +53,7 @@ flowchart LR
 
 Most exoplanets are much fainter than their host stars and are not spatially resolved in ordinary detection data. Astronomers often observe the **star–planet system** instead. A planet may remove a small fraction of starlight when it crosses the stellar disk, or its gravity may move the star toward and away from the observer. Those effects are translated into measurements such as flux versus time or spectral-line position versus time.
 
-![Diagram showing a planet-star system producing a recorded signal that is modeled and checked](../assets/detection-signal-chain.svg)
+![Diagram showing a planet-star system producing a recorded signal that is modeled and checked](https://alembic.orz.how/d/doc-drn8y22pkw8u)
 
 *Figure 1.1. Detection as an evidence chain. Original diagram by Yu Wang for this package.*
 
@@ -99,7 +99,7 @@ $$
 \delta \approx \left(\frac{R_p}{R_\star}\right)^2.
 $$
 
-![Schematic planet positions and the corresponding transit light-curve dip](../assets/transit-light-curve.svg)
+![Schematic planet positions and the corresponding transit light-curve dip](https://alembic.orz.how/d/doc-um0d07g74wn2)
 
 *Figure 1.2. Schematic transit geometry and light curve; not measured data. Original diagram by Yu Wang.*
 
@@ -143,7 +143,7 @@ The ratio is unchanged because the depth is unchanged. Since $R_p=0.100R_\star$,
 
 A planet and star both orbit their common center of mass. The star’s orbit is much smaller, but its line-of-sight motion can shift spectral lines through the Doppler effect. Lines shift toward shorter wavelengths while the star approaches and toward longer wavelengths while it recedes. Converting repeated spectral measurements into velocity produces a **radial-velocity curve**.
 
-![Diagram connecting a star's reflex orbit to a repeating radial-velocity curve](../assets/radial-velocity-wobble.svg)
+![Diagram connecting a star's reflex orbit to a repeating radial-velocity curve](https://alembic.orz.how/d/doc-cin5fy6uts4o)
 
 *Figure 1.3. Reflex motion and a schematic radial-velocity curve. Original diagram by Yu Wang.*
 
@@ -177,7 +177,7 @@ System A produces the larger radial-velocity amplitude because more of the orbit
 
 No single checklist confirms every planet. The appropriate tests depend on the signal and system. A candidate may be challenged with higher-resolution imaging, color-dependent photometry, repeated spectroscopy, activity indicators, timing consistency, or dynamical checks. Transit and radial velocity are especially complementary: one constrains size and alignment while the other supplies dynamical evidence and a mass constraint.
 
-![NASA's Kepler spacecraft standing in a clean processing facility before launch](../assets/kepler-clean-room.jpg)
+![NASA's Kepler spacecraft standing in a clean processing facility before launch](https://alembic.orz.how/d/doc-reoiglzcpiv6)
 
 *Figure 1.4. NASA’s Kepler spacecraft prepared in a clean facility before its 2009 launch. NASA/Troy Cryder; public domain; resized for this package.*
 

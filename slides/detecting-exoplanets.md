@@ -53,7 +53,7 @@ flowchart LR
 <!-- slide main-side 3/2 -->
 ## The planet is often not the measured object
 <!-- @main -->
-![Planet-star interaction leading to recorded signals and a tested claim](../assets/detection-signal-chain.svg =640x)
+![Planet-star interaction leading to recorded signals and a tested claim](https://alembic.orz.how/d/doc-drn8y22pkw8u =640x)
 <!-- @side -->
 - **Transit search:** flux vs time
 - **Doppler search:** line position vs time
@@ -93,7 +93,7 @@ flowchart LR
 <!-- slide main-side 3/2 -->
 ## Read the light curve
 <!-- @main -->
-![Schematic transit geometry and light curve](../assets/transit-light-curve.svg =650x)
+![Schematic transit geometry and light curve](https://alembic.orz.how/d/doc-um0d07g74wn2 =650x)
 <!-- @side -->
 - dip spacing → period
 - depth → radius ratio
@@ -171,7 +171,7 @@ brightness changes
 <!-- slide main-side 3/2 -->
 ## Reflex motion creates a repeating curve
 <!-- @main -->
-![Stellar reflex orbit and radial-velocity curve](../assets/radial-velocity-wobble.svg =660x)
+![Stellar reflex orbit and radial-velocity curve](https://alembic.orz.how/d/doc-cin5fy6uts4o =660x)
 <!-- @side -->
 - toward us → blueshift
 - away from us → redshift
@@ -232,7 +232,7 @@ Check line shape, activity indicators, stability, and other observations.
 <!-- slide main-side 3/2 -->
 ## Surveys trade detail for scale
 <!-- @main -->
-![Kepler spacecraft in a clean processing facility](../assets/kepler-clean-room.jpg =500x)
+![Kepler spacecraft in a clean processing facility](https://alembic.orz.how/d/doc-reoiglzcpiv6 =500x)
 <!-- @side -->
 - Kepler monitored many stars repeatedly
 - transit surveys scale through simultaneous photometry

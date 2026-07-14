@@ -59,7 +59,7 @@ $$
 \rho=\frac{M}{\frac{4}{3}\pi R^3}=\frac{3M}{4\pi R^3}.
 $$
 
-![Diagram showing transit radius and radial-velocity mass combining into mean density and broad interior clues](../assets/mass-radius-density.svg)
+![Diagram showing transit radius and radial-velocity mass combining into mean density and broad interior clues](https://alembic.orz.how/d/doc-9ic6qdahxywj)
 
 *Figure 2.1. Complementary measurements yield mean density, not a unique interior. Original diagram by Yu Wang.*
 
@@ -133,11 +133,11 @@ When a transiting planet crosses its star, a small portion of starlight passes t
 
 During **secondary eclipse**, the star hides the planet. Comparing star-plus-planet light just outside eclipse with star-only light during eclipse can isolate a small planetary contribution. Depending on wavelength, that contribution can include thermal emission and reflected light. Directly separated planetary light offers another route for a limited set of favorable systems.
 
-![Diagram comparing transmission observations during transit with difference measurements during secondary eclipse](../assets/atmosphere-spectroscopy.svg)
+![Diagram comparing transmission observations during transit with difference measurements during secondary eclipse](https://alembic.orz.how/d/doc-dc18sm0ivs1e)
 
 *Figure 2.2. Two ways to obtain wavelength-dependent planet–star contrast. Original diagram by Yu Wang.*
 
-![The assembled primary mirror of the James Webb Space Telescope in a clean room with technicians and lifting equipment](../assets/jwst-primary-mirror.jpg)
+![The assembled primary mirror of the James Webb Space Telescope in a clean room with technicians and lifting equipment](https://alembic.orz.how/d/doc-yyc1r3efqryb)
 
 *Figure 2.3. The assembled Webb primary mirror before launch. NASA/Goddard/Chris Gunn; public domain; resized for this package.*
 
@@ -171,7 +171,7 @@ Possible explanations include: (1) an atmosphere with high clouds or haze that m
 
 Characterization becomes reliable when each conclusion stays attached to its evidence level. A recorded spectrum or light curve is not yet a planet property. A model-supported property is not yet a climate. A climate possibility is not yet biology. Each upward step requires new observations, uncertainty analysis, and tests of alternative explanations.
 
-![Four-step evidence ladder from recorded signal to a possible life claim](../assets/habitability-evidence-ladder.svg)
+![Four-step evidence ladder from recorded signal to a possible life claim](https://alembic.orz.how/d/doc-8tjhq2wv6xik)
 
 *Figure 2.4. A claim should not rise above its evidence. Original diagram by Yu Wang.*
 
